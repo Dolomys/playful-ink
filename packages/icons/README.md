@@ -3,7 +3,7 @@
 [Gallery](https://dolomys.github.io/playful-ink/#icons) · [Individual files](svg/) · [Catalog](catalog.json)
 
 ```sh
-npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.2.1.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.2.2.tgz
 ```
 
 Use a catalog ID to get the corresponding image as a data URL.

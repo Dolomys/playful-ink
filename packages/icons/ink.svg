@@ -173,13 +173,12 @@
 <symbol id="target" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(4 40 40)"><circle cx="37" cy="43" r="29" fill="#ff6359"/><circle cx="37" cy="43" r="20" fill="#fffdf8"/><circle cx="37" cy="43" r="11" fill="#ff6359"/><path d="M37 43 65 15M55 25V13l10-7v10h9l-8 10Z" fill="#82c7ff"/></g></symbol>
 <symbol id="spark" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 40 40)"><path d="M33 9Q30 39 6 40q25 5 27 31 4-27 26-31Q36 37 33 9Z" fill="#ffdc53"/><path d="M60 6l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" fill="#ff88ae"/><circle cx="62" cy="58" r="6" fill="#b396ff"/></g></symbol>
 <symbol id="surf" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
-<g transform="rotate(36 40 39)">
-<path d="M40 1C23 13 24 48 30 70L40 66 50 67C56 48 57 13 40 1Z" fill="#ffab39"/>
-<path d="M27 33L52 22Q53 27 53 33L27 45Z" fill="#fffdf8"/>
-<path fill="none" stroke="#201d26" stroke-width="2.4" d="M40 3V66"/>
+<g transform="rotate(39 40 40)">
+<path d="M40 -3C22 11 22 47 30 78L40 74 50 78C58 47 58 11 40 -3Z" fill="#ffab39"/>
+<path d="M25.3 31 52.8 19Q54 24 54.6 30L24.9 43Z" fill="#fffdf8"/>
+<path d="M24.9 43 54.6 30Q55.1 35 55.1 39L25.4 52Z" fill="#ff6359"/>
+<path d="M40 0V74" stroke-width="2.3"/>
 </g>
-<path d="M5 57Q15 63 26 59C42 56 41 36 58 36Q72 36 74 50Q65 42 60 49Q54 59 73 60C58 76 16 75 5 57Z" fill="#82c7ff"/>
-<path fill="none" stroke="#fffdf8" stroke-width="3" d="M42 61Q48 58 50 53"/>
 </symbol>
 <symbol id="wave" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 40 40)"><path d="M5 61C28 61 19 8 53 13q20 2 20 24-10-12-19-3-10 15 18 26Q36 74 5 61Z" fill="#82c7ff"/><path d="M24 33q12-27 35-20 15 6 14 24-13-13-21 0-9 5-10-6-12 11-18 2Z" fill="#fffdf8"/><path d="M26 55l7-9m4 10 2-3" fill="none"/></g></symbol>
 <symbol id="snorkel" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 40 40)"><path d="M6 33Q6 26 14 26H51Q62 26 61 35L58 53Q53 62 41 54L34 48 26 55Q13 61 9 52Z" fill="#82c7ff"/><path d="M34 27v21M16 40l6-6m23 9 6-7" fill="none"/><path d="M65 11h8v45q0 17-27 13v-7q19 2 19-9Z" fill="#ff6359"/><path d="M65 20h8" fill="none"/></g></symbol>
