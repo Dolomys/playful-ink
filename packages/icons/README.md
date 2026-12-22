@@ -1,12 +1,12 @@
 # @playful-ink/icons
 
-[Galerie](https://dolomys.github.io/playful-ink/#icones) · [Fichiers individuels](svg/) · [Catalogue](catalog.json)
+[Gallery](https://dolomys.github.io/playful-ink/#icons) · [Individual files](svg/) · [Catalog](catalog.json)
 
 ```sh
-npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.1.0.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.2.0.tgz
 ```
 
-En JavaScript, utilise les identifiants du catalogue pour obtenir des URL de données intégrées au module.
+Use a catalog ID to get the corresponding image as a data URL.
 
 ```js
 import { sources, catalog } from "@playful-ink/icons"
@@ -16,7 +16,7 @@ image.src = sources.pizza
 image.alt = catalog.find(item => item.id === "pizza").name
 ```
 
-Avec React 18 ou plus récent, importe le composant dédié.
+With React 18 or later, import the component directly.
 
 ```jsx
 import { Icon } from "@playful-ink/icons/react"
@@ -24,4 +24,4 @@ import { Icon } from "@playful-ink/icons/react"
 export const Example = () => <Icon name="pizza" size={64} alt="Pizza" />
 ```
 
-Pour une seule image, copie simplement [le fichier](svg/pizza.svg) dans les ressources du projet. Cela évite de charger la collection entière.
+For a single asset, copy the [individual file](svg/pizza.svg) into your project to avoid loading the entire collection.

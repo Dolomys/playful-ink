@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width,initial-scale=1"
   />
-  <title>Playful Ink · Direction artistique</title>
+  <title>Playful Ink · Art direction</title>
   <link rel="stylesheet" href="style.css" />
   <style>
     * {
@@ -146,17 +146,16 @@
     }
   </style>
   <body class="bingo-ui">
-    <header><b>Playful Ink</b><span>Direction artistique · 01</span></header>
+    <header><b>Playful Ink</b><span>Art direction · 01</span></header>
     <section>
       <div>
         <h1 class="bingo-title">
-          Du papier, de l’encre<br />et un peu de malice.
+          Paper, ink and<br />a little mischief.
         </h1>
         <p>
-          Un fond crème, un trait franc et des boutons qui s’enfoncent sous le
-          doigt.
+          Cream paper, bold outlines and buttons that sink when you press them.
         </p>
-        <button class="bingo-button" id="play">Changer la couleur</button>
+        <button class="bingo-button" id="play">Change color</button>
       </div>
       <div class="sample bingo-card">
         <svg
@@ -176,26 +175,26 @@
             stroke-linecap="round"
           />
         </svg>
-        <output>Lilas</output>
+        <output>Lilac</output>
       </div>
     </section>
-    <h2>Les couleurs</h2>
+    <h2>Colors</h2>
     <div class="palette"></div>
-    <h2>La typographie</h2>
+    <h2>Typography</h2>
     <div class="duo">
       <div class="bingo-card">
         <small>Bricolage Grotesque · 800</small>
-        <p class="bingo-title">En route !</p>
+        <p class="bingo-title">Let’s go!</p>
       </div>
       <div class="bingo-card" style="--surface: var(--sky)">
-        <small>DM Sans · 500 et 750</small>
-        <p>Prochaine étape, Lisbonne.</p>
-        <strong>Revoir le trajet ↻</strong>
+        <small>DM Sans · 500 and 750</small>
+        <p>Next stop, Lisbon.</p>
+        <strong>View route ↻</strong>
       </div>
     </div>
     <p>
-      <a href="GUIDE.md">Guide et prompts</a> ·
-      <a href="style.css">Variables CSS</a>
+      <a href="GUIDE.md">Guide and prompts</a> ·
+      <a href="style.css">CSS variables</a>
     </p>
     <script>
       const palette = document.querySelector(".palette");
@@ -210,7 +209,7 @@
           .trim()
           .toUpperCase();
         const name =
-          "Papier Encre Action Progression Lilas Miel Ciel Pêche Citron Rose Menthe Coche".split(
+          "Paper Ink Action Progress Lilac Honey Sky Peach Lemon Rose Mint Check".split(
             " ",
           )[i];
         palette.insertAdjacentHTML(

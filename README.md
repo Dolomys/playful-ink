@@ -1,50 +1,50 @@
-[![Playful Ink · Du papier, de l’encre et un peu de malice](previews/playful-ink.png)](https://dolomys.github.io/playful-ink/)
+[![Playful Ink · Paper, ink and a little mischief](previews/playful-ink.png)](https://dolomys.github.io/playful-ink/)
 
 # Playful Ink
 
-Une direction artistique inspirée des jeux de poche imprimés. Le skill guide ton agent dans la conception d’une interface. Les illustrations se téléchargent ou s’installent séparément.
+Give your app the feel of a pocket game printed on warm paper. The design skill guides your coding agent. The illustrations come in two independent collections.
 
-**[Ouvrir la vitrine](https://dolomys.github.io/playful-ink/)** · [Explorer les icônes](https://dolomys.github.io/playful-ink/#icones) · [Choisir un avatar](https://dolomys.github.io/playful-ink/#avatars)
+**[Open the gallery](https://dolomys.github.io/playful-ink/)** · [Browse icons](https://dolomys.github.io/playful-ink/#icons) · [Pick an avatar](https://dolomys.github.io/playful-ink/#avatars)
 
-| Module | Contenu | Pour commencer |
+| Module | What’s inside | Get started |
 | --- | --- | --- |
-| [Skill](skills/playful-ink/SKILL.md) | Guide, typographies, composants CSS et interactions | [Lire le guide](skills/playful-ink/assets/GUIDE.md) |
-| [Icons](packages/icons/) | 256 dessins vectoriels, 18 familles, catalogue et symboles SVG | [Télécharger le ZIP](https://dolomys.github.io/playful-ink/icons.zip) |
-| [Avatars](packages/avatars/) | 23 portraits WebP de 192 × 192 px, catalogue français | [Télécharger le ZIP](https://dolomys.github.io/playful-ink/avatars.zip) |
+| [Design skill](skills/playful-ink/SKILL.md) | Art direction, fonts, CSS components and interactions | [Read the guide](skills/playful-ink/assets/GUIDE.md) |
+| [Icons](packages/icons/) | 256 SVGs in 18 categories, a catalog and a sprite sheet | [Download ZIP](https://dolomys.github.io/playful-ink/icons.zip) |
+| [Avatars](packages/avatars/) | 23 illustrated portraits in WebP at 192 × 192 px, with a catalog | [Download ZIP](https://dolomys.github.io/playful-ink/avatars.zip) |
 
-## Le skill
+## Install the skill
 
 ```sh
 npx skills add Dolomys/playful-ink -g
 ```
 
-Retire `-g` pour limiter l’installation au projet. Essaie par exemple dans Codex.
+Omit `-g` to install in the current project. Try this in Codex.
 
-> $playful-ink Transforme l’accueil de mon carnet de voyage. Mets la prochaine étape en avant et anime un tampon de passeport à la validation. Garde ma navigation.
+> $playful-ink Redesign my travel journal home screen. Highlight the next stop and animate a passport stamp when I check in. Keep my existing navigation.
 
-![Un carnet de voyage avec trois cartes illustrées et une validation menthe](previews/interface.png)
+![Three travel cards with a violet button and a mint confirmation](previews/interface.png)
 
-La [planche interactive](skills/playful-ink/assets/index.html) s’ouvre localement dans un navigateur. Les polices latines sont fournies avec leurs licences SIL Open Font License 1.1 pour [Bricolage Grotesque](skills/playful-ink/assets/fonts/bricolage-grotesque-LICENSE.txt) et [DM Sans](skills/playful-ink/assets/fonts/dm-sans-LICENSE.txt).
+Open the [interactive sample](skills/playful-ink/assets/index.html) locally in your browser. The Latin font files include SIL Open Font License 1.1 notices for [Bricolage Grotesque](skills/playful-ink/assets/fonts/bricolage-grotesque-LICENSE.txt) and [DM Sans](skills/playful-ink/assets/fonts/dm-sans-LICENSE.txt).
 
-## Icônes
+## Icons
 
-[![Les 256 icônes illustrées](previews/icons.png)](https://dolomys.github.io/playful-ink/#icones)
+[![All 256 illustrated icons](previews/icons.png)](https://dolomys.github.io/playful-ink/#icons)
 
-La version 1.1.0 ajoute 141 dessins. Essaie [les nouveautés](https://dolomys.github.io/playful-ink/#nouveautes) pour voir la planche de surf, le surfeur, le kayak ou les palmes. Recherche « raclette » pour trouver le fromage ou « karaoké » pour retrouver le micro. Chaque dessin est disponible en SVG individuel. La [planche de symboles](packages/icons/ink.svg) réunit les 256 dessins dans un fichier.
+[Explore 141 additions](https://dolomys.github.io/playful-ink/#new) including a surfboard, surfer, kayak and flippers. Search for “raclette” to find cheese or “karaoke” to find the microphone. Download a single SVG or grab the [sprite sheet](packages/icons/ink.svg).
 
 ## Avatars
 
-[![Les 23 portraits de la collection](previews/avatars.png)](https://dolomys.github.io/playful-ink/#avatars)
+[![The 23 illustrated portraits](previews/avatars.png)](https://dolomys.github.io/playful-ink/#avatars)
 
-Les portraits sont carrés. Le composant React les affiche en cercle par défaut. Chaque avatar a son propre [fichier WebP](packages/avatars/webp/).
+The [WebP files](packages/avatars/webp/) are square. The React component displays them in a circle by default. Existing French avatar IDs still work with the React component and the JavaScript source map.
 
-## Installer les collections
+## Install the collections
 
-Choisis la commande du pack qui t’intéresse. Les archives npm sont hébergées sur GitHub Pages. Chaque pack expose un catalogue et des sources d’images en JavaScript, des types TypeScript et un composant React optionnel.
+Choose either or both packages. GitHub Pages hosts the npm archives. Each package includes a catalog, image data URLs, TypeScript declarations and an optional React component.
 
 ```sh
-npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.1.0.tgz
-npm install https://dolomys.github.io/playful-ink/playful-ink-avatars-1.0.0.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.2.0.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-avatars-1.1.0.tgz
 ```
 
 ```jsx
@@ -53,15 +53,15 @@ import { Avatar } from "@playful-ink/avatars/react"
 
 export function Profile() {
   return <div>
-    <Avatar name="tigre" alt="Tigre" size={64} />
-    <Icon name="camera" alt="Photo" size={32} />
+    <Avatar name="tiger" alt="Tiger" size={64} />
+    <Icon name="camera" alt="Camera" size={32} />
   </div>
 }
 ```
 
-## Développement
+## Development
 
-Le monorepo utilise npm workspaces. Avec Node.js 22, npm, zip, unzip, tar et Python 3, lance les commandes suivantes à la racine.
+This monorepo uses npm workspaces. Install Node.js 22, npm, zip, unzip, tar and Python 3, then run these commands at the repository root.
 
 ```sh
 npm ci --ignore-scripts
@@ -70,4 +70,4 @@ npm test
 npm run preview
 ```
 
-Ouvre [la vitrine locale](http://127.0.0.1:3241/). Le script de compilation lit les catalogues et les fichiers de chaque collection, génère les modules JavaScript et TypeScript puis assemble le site et les archives dans `dist/`. Relance la compilation après chaque modification. GitHub Actions teste et déploie la vitrine à chaque push sur `main`.
+Open the [local gallery](http://127.0.0.1:3241/). The build reads the catalogs and assets, generates JavaScript modules and TypeScript declarations, then assembles the site and archives in `dist/`. Rebuild after edits. GitHub Actions tests and deploys the site on every push to `main`.

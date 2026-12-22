@@ -1,140 +1,140 @@
 [
   {
-    "name": "Renard",
-    "id": "renard",
-    "keywords": "fox",
-    "group": "Forêt"
+    "name": "Fox",
+    "id": "fox",
+    "keywords": "clever woodland",
+    "group": "Forest"
   },
   {
-    "name": "Grenouille",
-    "id": "grenouille",
-    "keywords": "frog",
-    "group": "Eau"
+    "name": "Frog",
+    "id": "frog",
+    "keywords": "green pond",
+    "group": "Water"
   },
   {
-    "name": "Tigre",
-    "id": "tigre",
-    "keywords": "tiger",
-    "group": "Sauvages"
+    "name": "Tiger",
+    "id": "tiger",
+    "keywords": "orange stripes",
+    "group": "Wildlife"
   },
   {
-    "name": "Lapin",
-    "id": "lapin",
-    "keywords": "rabbit",
-    "group": "Compagnons"
+    "name": "Rabbit",
+    "id": "rabbit",
+    "keywords": "bunny ears",
+    "group": "Companions"
   },
   {
-    "name": "Chien",
-    "id": "chien",
-    "keywords": "dog",
-    "group": "Compagnons"
+    "name": "Dog",
+    "id": "dog",
+    "keywords": "puppy playful",
+    "group": "Companions"
   },
   {
-    "name": "Panda roux",
-    "id": "panda-roux",
-    "keywords": "red panda",
-    "group": "Sauvages"
+    "name": "Red panda",
+    "id": "red-panda",
+    "keywords": "smile",
+    "group": "Wildlife"
   },
   {
-    "name": "Chat amoureux",
-    "id": "chat-amoureux",
-    "keywords": "cat coeur",
-    "group": "Compagnons"
+    "name": "Lovestruck cat",
+    "id": "lovestruck-cat",
+    "keywords": "kitten hearts love",
+    "group": "Companions"
   },
   {
-    "name": "Hibou",
-    "id": "hibou",
-    "keywords": "owl",
-    "group": "Forêt"
+    "name": "Owl",
+    "id": "owl",
+    "keywords": "surprised bird",
+    "group": "Forest"
   },
   {
     "name": "Koala",
     "id": "koala",
-    "keywords": "koala",
-    "group": "Sauvages"
+    "keywords": "sleepy",
+    "group": "Wildlife"
   },
   {
-    "name": "Requin",
-    "id": "requin",
-    "keywords": "shark",
-    "group": "Eau"
+    "name": "Shark",
+    "id": "shark",
+    "keywords": "teeth grin",
+    "group": "Water"
   },
   {
-    "name": "Ours",
-    "id": "ours",
-    "keywords": "bear lunettes",
-    "group": "Forêt"
+    "name": "Bear",
+    "id": "bear",
+    "keywords": "sunglasses cool",
+    "group": "Forest"
   },
   {
-    "name": "Canard",
-    "id": "canard",
-    "keywords": "duck",
-    "group": "Eau"
+    "name": "Duck",
+    "id": "duck",
+    "keywords": "yellow bird",
+    "group": "Water"
   },
   {
     "name": "Lion",
     "id": "lion",
-    "keywords": "lion",
-    "group": "Sauvages"
+    "keywords": "mane king",
+    "group": "Wildlife"
   },
   {
     "name": "Axolotl",
     "id": "axolotl",
-    "keywords": "axolotl",
-    "group": "Eau"
+    "keywords": "pink",
+    "group": "Water"
   },
   {
-    "name": "Chauve-souris",
-    "id": "chauve-souris",
-    "keywords": "bat",
-    "group": "Forêt"
+    "name": "Bat",
+    "id": "bat",
+    "keywords": "wings night",
+    "group": "Forest"
   },
   {
-    "name": "Cochon",
-    "id": "cochon",
-    "keywords": "pig",
-    "group": "Compagnons"
+    "name": "Pig",
+    "id": "pig",
+    "keywords": "piglet laughing",
+    "group": "Companions"
   },
   {
-    "name": "Mouton",
-    "id": "mouton",
-    "keywords": "sheep",
-    "group": "Compagnons"
+    "name": "Sheep",
+    "id": "sheep",
+    "keywords": "lamb wool",
+    "group": "Companions"
   },
   {
     "name": "Hamster",
     "id": "hamster",
-    "keywords": "hamster",
-    "group": "Compagnons"
+    "keywords": "cheeks",
+    "group": "Companions"
   },
   {
     "name": "Crocodile",
     "id": "crocodile",
-    "keywords": "crocodile",
-    "group": "Eau"
+    "keywords": "teeth alligator",
+    "group": "Water"
   },
   {
-    "name": "Raton laveur",
-    "id": "raton-laveur",
-    "keywords": "raccoon",
-    "group": "Forêt"
+    "name": "Raccoon",
+    "id": "raccoon",
+    "keywords": "mask",
+    "group": "Forest"
   },
   {
-    "name": "Dalmatien",
-    "id": "dalmatien",
-    "keywords": "dalmatian chien",
-    "group": "Compagnons"
+    "name": "Dalmatian",
+    "id": "dalmatian",
+    "keywords": "dog spots",
+    "group": "Companions"
   },
   {
-    "name": "Singe",
-    "id": "singe",
-    "keywords": "monkey",
-    "group": "Sauvages"
+    "name": "Monkey",
+    "id": "monkey",
+    "keywords": "skeptical",
+    "group": "Wildlife"
   },
   {
-    "name": "Pingouin",
-    "id": "pingouin",
-    "keywords": "penguin",
-    "group": "Eau"
+    "name": "Penguin",
+    "id": "penguin",
+    "keywords": "bird winter",
+    "group": "Water"
   }
 ]

@@ -50,6 +50,7 @@ for (const lib of ["icons", "avatars"]) {
       ";base64," +
       readFileSync(file).toString("base64");
   }
+  const aliases = icons ? {} : json(join(dir, "aliases.json"));
   const save = (file, text) => writeFileSync(join(dir, file), text + "\n");
   save(
     "index.js",
@@ -57,12 +58,14 @@ for (const lib of ["icons", "avatars"]) {
       JSON.stringify(catalog) +
       ";\nexport const sources = " +
       JSON.stringify(assets) +
-      ";",
+      ";\nfor (const [oldId,id] of Object.entries(" +
+      JSON.stringify(aliases) +
+      ")) Object.defineProperty(sources,oldId,{value:sources[id]});",
   );
   save(
     "index.d.ts",
     "export type Id = " +
-      Object.keys(assets)
+      Object.keys({ ...assets, ...aliases })
         .map((id) => JSON.stringify(id))
         .join(" | ") +
       ";\nexport declare const sources: Record<Id,string>;\nexport declare const catalog: {id:Id;name:string;group:string;keywords:string;since?:string}[];",
@@ -82,6 +85,9 @@ import type {Id} from "./index.js";
 export declare function ${component}(props: Omit<ImgHTMLAttributes<HTMLImageElement>,"src"|"name"> & {name:Id;size?:number}):ReactElement;`,
   );
   cpSync(join(dir, ext), join(out, ext), { recursive: true });
+  for (const [oldId, id] of Object.entries(aliases)) {
+    cpSync(join(out, ext, id + "." + ext), join(out, ext, oldId + "." + ext));
+  }
   execFileSync(
     "zip",
     [

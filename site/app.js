@@ -23,8 +23,8 @@ const normalize = (s) =>
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "");
 let lib, ext, group, all, component;
-const latest = "Nouveautés";
-const isNew = (item) => item.since === data.versions.icons;
+const latest = "New";
+const isNew = (item) => item.since === "1.1.0";
 const icons = [
   ...data.icons.filter(isNew),
   ...data.icons.filter((i) => !isNew(i)),
@@ -50,10 +50,10 @@ function select(type) {
   lib = type;
   const svg = lib === "icons";
   ext = svg ? "svg" : "webp";
-  all = group = svg ? "Toutes" : "Tous";
+  all = group = "All";
   component = svg ? "Icon" : "Avatar";
   input.value = "";
-  input.placeholder = "Rechercher…";
+  input.placeholder = "Search…";
   document
     .querySelectorAll("[data-tab]")
     .forEach((b) => b.setAttribute("aria-pressed", b.dataset.tab === type));
@@ -68,11 +68,7 @@ function select(type) {
       button.onclick = () => {
         group = name;
         if (svg)
-          history.replaceState(
-            null,
-            "",
-            name === latest ? "#nouveautes" : "#icones",
-          );
+          history.replaceState(null, "", name === latest ? "#new" : "#icons");
 
         render();
       };
@@ -115,17 +111,16 @@ function render() {
 input.oninput = render;
 $("#reset").onclick = () => select(lib);
 function route() {
-  if (!lib || ["#avatars", "#icones", "#nouveautes"].includes(location.hash))
+  const alias = { "#icones": "#icons", "#nouveautes": "#new" }[location.hash];
+  if (alias) history.replaceState(null, "", alias);
+
+  if (!lib || ["#avatars", "#icons", "#new"].includes(location.hash))
     select(location.hash === "#avatars" ? "avatars" : "icons");
-  if (location.hash === "#nouveautes") {
+  if (location.hash === "#new") {
     group = latest;
     render();
   }
-  if (
-    ["#icones", "#avatars", "#collection", "#nouveautes"].includes(
-      location.hash,
-    )
-  )
+  if (["#icons", "#avatars", "#collection", "#new"].includes(location.hash))
     $("#collection").scrollIntoView();
 }
 window.onhashchange = route;
@@ -139,12 +134,12 @@ document.querySelectorAll("[data-tab]").forEach(
   (b) =>
     (b.onclick = () => {
       const id = b.dataset.tab;
-      history.replaceState(null, "", id === "icons" ? "#icones" : "#avatars");
+      history.replaceState(null, "", id === "icons" ? "#icons" : "#avatars");
       select(id);
     }),
 );
 const code = (text, label) =>
-  `<button class="code" title="Copier" aria-label="Copier ${label}"><span>${text.replaceAll("<", "&lt;")}</span>${icon("copy")}</button>`;
+  `<button class="code" title="Copy" aria-label="Copy ${label}"><span>${text.replaceAll("<", "&lt;")}</span>${icon("copy")}</button>`;
 function modal(title, tag, html) {
   body.innerHTML = `<span class="tag">${tag}</span><h2 id="heading">${title}</h2>${html}`;
   dlg.showModal();
@@ -167,7 +162,7 @@ async function copy(button, text) {
   try {
     await navigator.clipboard.writeText(text);
     const old = button.innerHTML;
-    button.textContent = "Copié !";
+    button.textContent = "Copied!";
     button.disabled = true;
     setTimeout(() => {
       button.innerHTML = old;
@@ -176,7 +171,7 @@ async function copy(button, text) {
   } catch {
     const area = document.createElement("textarea");
     area.value = text;
-    area.setAttribute("aria-label", "Texte à copier");
+    area.setAttribute("aria-label", "Text to copy");
     body.append(area);
     area.select();
   }
@@ -190,13 +185,13 @@ document.querySelectorAll("[data-skill]").forEach(
     (b.onclick = () =>
       modal(
         "Playful Ink",
-        "Skill de design",
+        "Design skill",
         `
-<p>Papier crème, contours à l’encre et boutons en relief. Le skill adapte les couleurs, la typo et les interactions à ton projet.</p>
-<b>1. Dans ton terminal</b>${code("npx skills add Dolomys/playful-ink -g", "la commande")}
-<b>2. Essaie dans Codex</b>${code("$playful-ink Transforme l’accueil de mon carnet de voyage. Mets la prochaine étape en avant et anime le tampon à la validation.", "le prompt")}
-<p>Les deux collections sont facultatives et s’installent séparément.</p>
-<a class="primary btn" href="${repo}/blob/main/skills/playful-ink/assets/GUIDE.md">Lire le guide ${icon("arrow")}</a>`,
+<p>Cream paper, bold outlines and tactile buttons. The skill adapts the palette, typography and interactions to your project.</p>
+<b>1. Run in your terminal</b>${code("npx skills add Dolomys/playful-ink -g", "command")}
+<b>2. Try it in Codex</b>${code("$playful-ink Redesign my travel journal home screen. Highlight the next stop and animate a passport stamp when I check in.", "prompt")}
+<p>Icons and avatars are optional. Install each pack separately.</p>
+<a class="primary btn" href="${repo}/blob/main/skills/playful-ink/assets/GUIDE.md">Read the guide ${icon("arrow")}</a>`,
       )),
 );
 function install() {
@@ -206,7 +201,7 @@ function install() {
       "-" +
       data.versions[lib] +
       ".tgz",
-    "la commande npm",
+    "npm command",
   );
 }
 function detail(item) {
@@ -215,9 +210,9 @@ function detail(item) {
     item.name,
     item.group,
     `<div class="${ext === "webp" ? "face" : ""}">${panel(item)}</div>
- <a class="btn primary" href="${file}" download>${icon("down")} Télécharger le ${ext === "svg" ? "SVG" : "WebP"}</a>
- ${ext === "svg" ? '<button class="btn" id="raw">' + icon("copy") + "Copier le SVG</button>" : ""}
- <details><summary>Utiliser avec React</summary><p>Installe le pack une seule fois.</p>${install()}<p>Puis importe le composant.</p>${code("import { " + component + ' } from "@playful-ink/' + lib + '/react"\n\n<' + component + ' name="' + item.id + '" size={64} alt="' + item.name + '" />', "le composant")}</details>`,
+ <a class="btn primary" href="${file}" download>${icon("down")} Download ${ext === "svg" ? "SVG" : "WebP"}</a>
+ ${ext === "svg" ? '<button class="btn" id="raw">' + icon("copy") + "Copy SVG</button>" : ""}
+ <details><summary>Use with React</summary><p>Install the pack once.</p>${install()}<p>Then import the component.</p>${code("import { " + component + ' } from "@playful-ink/' + lib + '/react"\n\n<' + component + ' name="' + item.id + '" size={64} alt="' + item.name + '" />', "component")}</details>`,
   );
   if ($("#raw")) {
     const button = $("#raw");
@@ -227,17 +222,17 @@ function detail(item) {
     button.onclick = async () => {
       const text = await content;
       if (text) copy(button, text);
-      else button.textContent = "SVG indisponible";
+      else button.textContent = "SVG unavailable";
     };
   }
 }
 $("#pack").onclick = () =>
   modal(
-    ext === "svg" ? "256 icônes SVG" : "23 avatars WebP",
-    "Collection complète",
+    ext === "svg" ? "256 SVG icons" : "23 WebP avatars",
+    "Full collection",
     `
- <p>${ext === "svg" ? "Chaque dessin en SVG, la planche de symboles et le catalogue des mots-clés." : "Les portraits en WebP 192 × 192 px avec leur catalogue."}</p>
- <a class="primary btn" download href="${lib}.zip">${icon("down")} Télécharger le ZIP</a>
- <b>Installer avec npm</b>${install()}
+ <p>${ext === "svg" ? "All 256 SVG files, a sprite sheet and a searchable catalog." : "All 23 portraits as 192 × 192 px WebP files, plus the catalog."}</p>
+ <a class="primary btn" download href="${lib}.zip">${icon("down")} Download ZIP</a>
+ <b>Install with npm</b>${install()}
  <a href="${repo}/tree/main/packages/${lib}">Documentation ${icon("arrow")}</a>`,
   );

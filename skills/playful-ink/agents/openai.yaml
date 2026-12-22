@@ -1,4 +1,4 @@
 interface:
   display_name: "Playful Ink"
-  short_description: "Appliquer la direction artistique rétro 2D Playful Ink"
-  default_prompt: "Utilise $playful-ink pour donner à cette application un style de jeu de poche illustré."
+  short_description: "Design tactile interfaces with retro 2D illustrations"
+  default_prompt: "Use $playful-ink to give this app the feel of an illustrated pocket game."

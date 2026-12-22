@@ -1,27 +1,27 @@
 # @playful-ink/avatars
 
-[Galerie](https://dolomys.github.io/playful-ink/#avatars) · [Fichiers individuels](webp/) · [Catalogue](catalog.json)
+[Gallery](https://dolomys.github.io/playful-ink/#avatars) · [Individual files](webp/) · [Catalog](catalog.json)
 
 ```sh
-npm install https://dolomys.github.io/playful-ink/playful-ink-avatars-1.0.0.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-avatars-1.1.0.tgz
 ```
 
-En JavaScript, utilise les identifiants du catalogue pour obtenir des URL de données intégrées au module.
+Use a catalog ID to get the corresponding image as a data URL.
 
 ```js
 import { sources, catalog } from "@playful-ink/avatars"
 
 const image = new Image()
-image.src = sources.renard
-image.alt = catalog.find(item => item.id === "renard").name
+image.src = sources.fox
+image.alt = catalog.find(item => item.id === "fox").name
 ```
 
-Avec React 18 ou plus récent, importe le composant dédié.
+With React 18 or later, import the component directly.
 
 ```jsx
 import { Avatar } from "@playful-ink/avatars/react"
 
-export const Example = () => <Avatar name="renard" size={64} alt="Renard" />
+export const Example = () => <Avatar name="fox" size={64} alt="Fox" />
 ```
 
-Pour une seule image, copie simplement [le fichier](webp/renard.webp) dans les ressources du projet. Cela évite de charger la collection entière.
+For a single asset, copy the [individual file](webp/fox.webp) into your project to avoid loading the entire collection.

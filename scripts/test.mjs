@@ -9,7 +9,7 @@ for (const [lib, ext, count] of [
   ["icons", "svg", 256],
   ["avatars", "webp", 23],
 ]) {
-  test(lib + " — fichiers, catalogue et archives", async () => {
+  test(lib + " — assets, catalog and archives", async () => {
     const { catalog, sources } = await import(
       "../packages/" + lib + "/index.js"
     );
@@ -45,7 +45,7 @@ for (const [lib, ext, count] of [
     }
   });
 }
-test("Le skill est autonome", () => {
+test("The skill is self-contained", () => {
   const files = readdirSync("skills/playful-ink", { recursive: true });
   assert(!files.some((f) => /\.(webp|svg)$/.test(f)));
   for (const file of ["SKILL.md", "assets/GUIDE.md", "assets/index.html"])
@@ -54,7 +54,7 @@ test("Le skill est autonome", () => {
       /bibi|images\/|mascotte/i,
     );
 });
-test("Vitrine — scripts et ressources", () => {
+test("Gallery scripts and assets", () => {
   execFileSync(process.execPath, ["--input-type=module", "--check"], {
     input: checkText("dist/app.js"),
   });
@@ -63,11 +63,11 @@ test("Vitrine — scripts et ressources", () => {
   ))
     readFileSync("dist/" + file);
 });
-test("Nouveautés et anciens liens", () => {
+test("New arrivals and legacy links", () => {
   const catalog = JSON.parse(checkText("packages/icons/catalog.json"));
   assert.equal(catalog.filter((i) => i.since === "1.1.0").length, 141);
   assert.equal(new Set(catalog.map((i) => i.group)).size, 18);
-  assert.equal(catalog.find((i) => i.id === "surf").group, "Mer");
+  assert.equal(catalog.find((i) => i.id === "surf").group, "Ocean");
   assert.equal(checkText("dist/ink.svg"), checkText("packages/icons/ink.svg"));
   const old = JSON.parse(
     execFileSync(
@@ -76,5 +76,19 @@ test("Nouveautés et anciens liens", () => {
       { encoding: "utf8" },
     ),
   );
-  assert.deepEqual(catalog.slice(0, old.length), old);
+  assert.deepEqual(
+    catalog.slice(0, old.length).map((i) => i.id),
+    old.map((i) => i.id),
+  );
+});
+test("English avatar names and legacy aliases", async () => {
+  const { sources, catalog } = await import("../packages/avatars/index.js");
+  assert.equal(catalog[0].name, "Fox");
+  assert.equal(sources.renard, sources.fox);
+  assert.equal(sources.tigre, sources.tiger);
+  assert.equal(Object.keys(sources).length, 23);
+  assert.deepEqual(
+    readFileSync("dist/webp/tigre.webp"),
+    readFileSync("dist/webp/tiger.webp"),
+  );
 });
