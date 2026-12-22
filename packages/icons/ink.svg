@@ -172,14 +172,37 @@
 <symbol id="magic" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 40 40)"><path d="M8 66 47 26l7 7-38 40Z" fill="#b396ff"/><path d="M52 6l6 13 15 1-11 10 3 15-13-8-14 8 3-15-10-10 15-1Z" fill="#ffdc53"/><path d="M16 19v12m-6-6h12m37 28v12m-6-6h12" fill="none"/></g></symbol>
 <symbol id="target" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(4 40 40)"><circle cx="37" cy="43" r="29" fill="#ff6359"/><circle cx="37" cy="43" r="20" fill="#fffdf8"/><circle cx="37" cy="43" r="11" fill="#ff6359"/><path d="M37 43 65 15M55 25V13l10-7v10h9l-8 10Z" fill="#82c7ff"/></g></symbol>
 <symbol id="spark" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 40 40)"><path d="M33 9Q30 39 6 40q25 5 27 31 4-27 26-31Q36 37 33 9Z" fill="#ffdc53"/><path d="M60 6l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" fill="#ff88ae"/><circle cx="62" cy="58" r="6" fill="#b396ff"/></g></symbol>
-<symbol id="surf" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0 40 40)"><g transform="rotate(28 40 40)"><path d="M40 5Q17 22 29 67L40 63 51 67Q63 22 40 5Z" fill="#ffab39"/><path d="M26 33L52 22 54 33 26 45Z" fill="#fffdf8"/><path d="M40 6v56" fill="none"/></g><path d="M6 57q9 7 19 0t19 0 17 0l11-2q-6 17-28 13Q18 76 6 57Z" fill="#82c7ff"/></g></symbol>
+<symbol id="surf" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(36 40 39)">
+<path d="M40 1C23 13 24 48 30 70L40 66 50 67C56 48 57 13 40 1Z" fill="#ffab39"/>
+<path d="M27 33L52 22Q53 27 53 33L27 45Z" fill="#fffdf8"/>
+<path fill="none" stroke="#201d26" stroke-width="2.4" d="M40 3V66"/>
+</g>
+<path d="M5 57Q15 63 26 59C42 56 41 36 58 36Q72 36 74 50Q65 42 60 49Q54 59 73 60C58 76 16 75 5 57Z" fill="#82c7ff"/>
+<path fill="none" stroke="#fffdf8" stroke-width="3" d="M42 61Q48 58 50 53"/>
+</symbol>
 <symbol id="wave" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 40 40)"><path d="M5 61C28 61 19 8 53 13q20 2 20 24-10-12-19-3-10 15 18 26Q36 74 5 61Z" fill="#82c7ff"/><path d="M24 33q12-27 35-20 15 6 14 24-13-13-21 0-9 5-10-6-12 11-18 2Z" fill="#fffdf8"/><path d="M26 55l7-9m4 10 2-3" fill="none"/></g></symbol>
 <symbol id="snorkel" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 40 40)"><path d="M6 33Q6 26 14 26H51Q62 26 61 35L58 53Q53 62 41 54L34 48 26 55Q13 61 9 52Z" fill="#82c7ff"/><path d="M34 27v21M16 40l6-6m23 9 6-7" fill="none"/><path d="M65 11h8v45q0 17-27 13v-7q19 2 19-9Z" fill="#ff6359"/><path d="M65 20h8" fill="none"/></g></symbol>
 <symbol id="float" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 40 40)"><circle cx="40" cy="40" r="31" fill="#ff6359"/><path d="M29 11q11-4 22 0l-6 17H35ZM11 29q-4 11 0 22l17-6V35ZM69 29q4 11 0 22l-17-6V35ZM29 69q11 4 22 0l-6-17H35Z" fill="#fffdf8"/><circle cx="40" cy="40" r="14" fill="#82c7ff"/></g></symbol>
 <symbol id="shell" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(4 40 40)"><path d="M29 66 8 36Q2 20 17 22q3-14 16-8 9-12 17 0 15-3 15 11 15 2 6 17L51 66Z" fill="#ff88ae"/><path d="M17 22l17 35m-1-43 5 41m12-41-6 41m21-30L49 57M29 66h22" fill="none"/></g></symbol>
 <symbol id="anchor" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 40 40)"><circle cx="40" cy="16" r="9" fill="#ffdc53"/><path d="M36 25h8v34q14-3 17-13l-6-1 16-12 1 19-6-3Q57 69 40 72 22 68 14 49l-6 3 1-19 16 12-6 1q4 11 17 13Z" fill="#bdc9e6"/><rect x="22" y="28" width="36" height="7" rx="5" fill="#ffdc53"/></g></symbol>
 <symbol id="lighthouse" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(6 40 40)"><path d="M23 67 31 30h18l8 37Z" fill="#fffdf8"/><path d="M28 42h24l3 11H26Z" fill="#ff6359"/><rect x="29" y="18" width="22" height="14" rx="1" fill="#ffdc53"/><path d="M24 18 40 6l16 12Z" fill="#ff6359"/><path d="M17 68h46M37 67v-7h6v7M9 21l11 3M61 24l10-4" fill="none"/></g></symbol>
-<symbol id="fins" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0 40 40)"><g transform="rotate(-13 40 40)"><rect x="16" y="9" width="23" height="26" rx="10" fill="#ffdc53"/><path d="M16 29h23l3 36q-15 6-29 0Z" fill="#ffdc53"/><path d="M24 39l-2 17m9-17 2 17" fill="none"/></g><g transform="rotate(13 40 40)"><rect x="41" y="9" width="23" height="26" rx="10" fill="#77dba4"/><path d="M41 29h23l3 36q-15 6-29 0Z" fill="#77dba4"/><path d="M49 39l-2 17m9-17 2 17" fill="none"/></g></g></symbol>
+<symbol id="fins" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(12 24 34)">
+<path d="M14 20C14 6 34 6 34 20V32L39 66 24 61 9 66 14 32Z" fill="#5cdbdd"/>
+<path d="M14 31Q24 38 34 31L35 38 24 44 13 38Z" fill="#ffdc53"/>
+<rect x="19" y="14" width="10" height="15" rx="5" fill="#48465c"/>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M18 45 16 56M30 45 32 56"/>
+</g>
+<g transform="translate(80 0) scale(-1 1)">
+<g transform="rotate(12 24 34)">
+<path d="M14 20C14 6 34 6 34 20V32L39 66 24 61 9 66 14 32Z" fill="#5cdbdd"/>
+<path d="M14 31Q24 38 34 31L35 38 24 44 13 38Z" fill="#ffdc53"/>
+<rect x="19" y="14" width="10" height="15" rx="5" fill="#48465c"/>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M18 45 16 56M30 45 32 56"/>
+</g>
+</g>
+</symbol>
 <symbol id="kayak" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 40 40)"><g transform="rotate(35 40 40)"><path d="M40 4Q8 38 40 76 72 39 40 4Z" fill="#ffab39"/><ellipse cx="40" cy="40" rx="9" ry="15" fill="#82c7ff"/></g><g transform="rotate(-45 40 40)"><path d="M40 20v40" fill="none"/><rect x="34" y="5" width="12" height="19" rx="5" fill="#ffdc53"/><rect x="34" y="56" width="12" height="19" rx="5" fill="#ffdc53"/></g></g></symbol>
 <symbol id="sunscreen" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 40 40)"><rect x="28" y="57" width="24" height="14" rx="5" fill="#ffab39"/><path d="M19 11h42l-6 48H25Z" fill="#fffdf8"/><circle cx="40" cy="35" r="10" fill="#ffdc53"/><path d="M40 20v5m0 20v5M25 35h5m20 0h5M19 17h42" fill="none"/></g></symbol>
 <symbol id="beachball" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(4 40 40)"><circle cx="40" cy="40" r="31" fill="#ffdc53"/><path d="M27 27Q56 25 68 53 74 39 68 26 49 12 27 27ZM27 27Q43 48 29 69L15 58Q31 51 27 27Z" fill="#ff6359"/><path d="M27 27Q9 30 9 44q-1-18 13-27Z" fill="#82c7ff"/><circle cx="27" cy="27" r="8" fill="#fffdf8"/></g></symbol>
@@ -188,14 +211,72 @@
 <symbol id="backpack" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 40 40)"><rect x="29" y="6" width="22" height="23" rx="5" fill="#bc7852"/><rect x="8" y="35" width="64" height="27" rx="5" fill="#82c7ff"/><rect x="16" y="14" width="48" height="57" rx="14" fill="#77dba4"/><rect x="23" y="42" width="34" height="21" rx="5" fill="#ffdc53"/><path d="M24 49h32m-7 0v5M33 25h14v8H33Z" fill="none"/></g></symbol>
 <symbol id="campfire" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 40 40)"><g transform="rotate(-19 40 40)"><rect x="9" y="53" width="60" height="10" rx="5" fill="#bc7852"/></g><g transform="rotate(19 40 40)"><rect x="10" y="53" width="60" height="10" rx="5" fill="#bc7852"/></g><path d="M25 51Q13 43 23 24L31 31Q43 19 37 6q28 13 19 28l7-6q6 18-11 24Z" fill="#ff6359"/><path d="M32 51Q28 43 42 32q11 8 5 19Z" fill="#ffdc53"/></g></symbol>
 <symbol id="boots" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 40 40)"><path d="M12 12h26l7 25 23 9q6 5 2 16H11Z" fill="#bc7852"/><rect x="9" y="55" width="63" height="12" rx="3" fill="#ffdc53"/><path d="M19 61v6m14-6v6m14-6v6m14-6v6M12 24h28M33 30l10-2m-7 11 9-4m-3 11 9-5" fill="none"/></g></symbol>
-<symbol id="binoculars" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0 40 40)"><rect x="22" y="27" width="35" height="17" rx="5" fill="#ffdc53"/><path d="M15 16h16l6 36H6Z" fill="#77dba4"/><circle cx="21" cy="54" r="15" fill="#82c7ff"/><path d="M16 53l5-5" fill="none"/><path d="M49 16h16l6 36H6Z" fill="#77dba4"/><circle cx="55" cy="54" r="15" fill="#82c7ff"/><path d="M50 53l5-5" fill="none"/></g></symbol>
+<symbol id="binoculars" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-6 40 40)">
+<rect x="15" y="11" width="17" height="14" rx="4" fill="#48465c"/>
+<path d="M6 48 13 23Q14 19 18 19H31Q36 19 36 25V51Z" fill="#ffdc53"/>
+<g transform="translate(80 0) scale(-1 1)">
+<rect x="15" y="11" width="17" height="14" rx="4" fill="#48465c"/>
+<path d="M6 48 13 23Q14 19 18 19H31Q36 19 36 25V51Z" fill="#ffdc53"/>
+</g>
+<rect x="30" y="26" width="20" height="19" rx="5" fill="#ffab39"/>
+<circle cx="40" cy="34" r="3" fill="#201d26"/>
+<circle cx="20" cy="51" r="15" fill="#48465c"/>
+<circle cx="20" cy="51" r="10" fill="#82c7ff"/>
+<path fill="none" stroke="#fffdf8" stroke-width="3" d="M16 50L19 47"/>
+<g transform="translate(80 0) scale(-1 1)">
+<circle cx="20" cy="51" r="15" fill="#48465c"/>
+<circle cx="20" cy="51" r="10" fill="#82c7ff"/>
+<path fill="none" stroke="#fffdf8" stroke-width="3" d="M16 50L19 47"/>
+</g>
+</g>
+</symbol>
 <symbol id="flashlight" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 40 40)"><g transform="rotate(32 40 40)"><rect x="30" y="26" width="20" height="45" rx="5" fill="#77dba4"/><path d="M19 11h42v12L50 35H30L19 23Z" fill="#ffdc53"/><path d="M20 20h40M40 43v8" fill="none"/></g></g></symbol>
-<symbol id="ski" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(6 40 40)"><g transform="rotate(-34 40 40)"><path d="M33 73V17Q34 4 40 4t7 13v56Z" fill="#82c7ff"/><rect x="34" y="30" width="12" height="19" rx="2" fill="#fffdf8"/><path d="M34 57h12" fill="none"/></g><g transform="rotate(34 40 40)"><path d="M33 73V17Q34 4 40 4t7 13v56Z" fill="#ff6359"/><rect x="34" y="30" width="12" height="19" rx="2" fill="#fffdf8"/><path d="M34 57h12" fill="none"/></g></g></symbol>
-<symbol id="snowboard" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 40 40)"><g transform="rotate(37 40 40)"><rect x="25" y="4" width="30" height="72" rx="14" fill="#b396ff"/><rect x="27" y="18" width="26" height="12" rx="5" fill="#ffdc53"/><rect x="27" y="50" width="26" height="12" rx="5" fill="#ffdc53"/><path d="M33 41l9-5-3 8 8-4" fill="none"/></g></g></symbol>
+<symbol id="ski" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(24 40 40)">
+<path d="M17 73Q20 42 17 20C14 3 33 3 30 20Q27 42 30 73Z" fill="#ff6359"/>
+<path d="M17 18 30 12 30 20 18 26Z" fill="#fffdf8"/>
+<rect x="18" y="34" width="11" height="8" rx="2" fill="#48465c"/>
+<rect x="18" y="47" width="11" height="7" rx="2" fill="#fffdf8"/>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M18 62H29"/>
+<g transform="translate(20 -3)">
+<path d="M17 73Q20 42 17 20C14 3 33 3 30 20Q27 42 30 73Z" fill="#ff6359"/>
+<path d="M17 18 30 12 30 20 18 26Z" fill="#fffdf8"/>
+<rect x="18" y="34" width="11" height="8" rx="2" fill="#48465c"/>
+<rect x="18" y="47" width="11" height="7" rx="2" fill="#fffdf8"/>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M18 62H29"/>
+</g>
+<path fill="none" stroke="#201d26" stroke-width="3" d="M62 15V70"/>
+<rect x="59" y="7" width="6" height="16" rx="3" fill="#b396ff"/>
+<path fill="none" stroke="#201d26" stroke-width="3.3" d="M56 61h12"/>
+</g>
+</symbol>
+<symbol id="snowboard" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-17 40 40)">
+<path d="M21 49 30 36 42 32 55 38 55 51H46L44 43 33 44 29 52Z" fill="#82c7ff"/>
+<path d="M8 29 26 24 36 22 47 26 56 32 68 33 67 41 52 41 44 35 29 39 27 32 8 37Z" fill="#ffab39"/>
+<path d="M13 28 14 36 8 37Q3 34 8 29ZM64 33h5q6 4 0 8h-6Z" fill="#48465c"/>
+<path d="M29 24Q22 6 39 6 54 6 51 24L39 30Z" fill="#b396ff"/>
+<rect x="35" y="15" width="20" height="10" rx="4" fill="#ffdc53"/>
+<path fill="none" stroke="#fffdf8" stroke-width="2.2" d="M43 18 40 22"/>
+<path d="M3 52Q10 57 20 57H61Q72 57 77 51 77 66 62 66H18Q3 66 3 52Z" fill="#b396ff"/>
+<path d="M21 57v-6h11l3 6ZM49 57l-4-7h10l6 7Z" fill="#201d26"/>
+</g>
+</symbol>
 <symbol id="parachute" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 40 40)"><path d="M9 36 34 62M25 36l10 26M55 36 45 62M71 36 46 62" fill="none"/><path d="M7 36A33 28 0 0 1 73 36Q64 30 55 36Q40 30 25 36Q16 30 7 36Z" fill="#ff6359"/><path d="M25 36Q26 10 40 8q14 2 15 28Q40 30 25 36Z" fill="#fffdf8"/><rect x="30" y="58" width="20" height="13" rx="5" fill="#ffdc53"/></g></symbol>
 <symbol id="climb" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 40 40)"><path fill-rule="evenodd" d="M21 25C27 3 62 5 61 26L57 56C54 78 15 74 17 51Z M31 27 27 51Q26 65 47 56L51 26Q49 12 31 27Z" fill="#77dba4"/><rect x="12" y="30" width="19" height="21" rx="5" fill="#ffab39"/><path d="M14 37h14m-14 7h14" fill="none"/></g></symbol>
 <symbol id="cabin" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(4 40 40)"><path d="M13 38 40 14 67 38v30H13Z" fill="#bc7852"/><path d="M14 45h52M14 56h52" fill="none"/><path d="M5 35 40 6l35 29-8 7-27-23L13 42Z" fill="#fffdf8"/><rect x="30" y="42" width="20" height="26" rx="1" fill="#ffdc53"/><circle cx="45" cy="56" r="1.6" fill="#201d26"/></g></symbol>
-<symbol id="hammock" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 40 40)"><path d="M12 9v61m56-61v61M6 18l15 12m53-12L59 30" fill="none"/><path d="M12 24Q40 48 68 24 42 89 12 24Z" fill="#77dba4"/><path d="M33 20h12l-12 9h12" fill="none"/></g></symbol>
+<symbol id="hammock" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 67Q12 50 12 23L17 22Q19 48 13 67Z" fill="#bc7852"/>
+<path d="M14 25Q8 23 3 30 2 17 12 18 10 13 5 10 16 6 18 16 26 8 34 18 24 17 22 22 31 23 30 31 23 26 14 25Z" fill="#77dba4"/>
+<g transform="translate(80 0) scale(-1 1)">
+<path d="M4 67Q12 50 12 23L17 22Q19 48 13 67Z" fill="#bc7852"/>
+<path d="M14 25Q8 23 3 30 2 17 12 18 10 13 5 10 16 6 18 16 26 8 34 18 24 17 22 22 31 23 30 31 23 26 14 25Z" fill="#77dba4"/>
+</g>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M4 68h14m44 0h14"/>
+<path d="M14 35Q40 52 66 35 44 84 14 35Z" fill="#ff6359"/>
+<path stroke-width="2.5" d="M24 41Q40 52 59 45L53 52Q35 55 24 41Z" fill="#ffdc53"/>
+</symbol>
 <symbol id="boxing" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(6 40 40)"><rect x="25" y="49" width="35" height="22" rx="5" fill="#fffdf8"/><path d="M24 54Q3 33 12 28q6-5 12 4Q13 8 40 7q24-2 24 18l-5 29Z" fill="#ff6359"/><path d="M24 32q9 2 10 11M39 62h8" fill="none"/></g></symbol>
 <symbol id="pingpong" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 40 40)"><g transform="rotate(37 40 40)"><rect x="34" y="39" width="12" height="35" rx="5" fill="#bc7852"/><ellipse cx="40" cy="29" rx="23" ry="25" fill="#ff6359"/><path d="M20 42h40q-20 25-40 0Z" fill="#fff1cc"/></g><circle cx="61" cy="57" r="9" fill="#fffdf8"/></g></symbol>
 <symbol id="badminton" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 40 40)"><g transform="rotate(31 40 40)"><path d="M29 53 12 14Q16 5 26 12q5-9 14-1 8-8 14 1 11-7 14 2L51 53Z" fill="#fffdf8"/><path d="M26 12l8 40m6-41v41m14-40-8 40M21 33h38" fill="none"/><rect x="27" y="48" width="26" height="22" rx="10" fill="#ffdc53"/><path d="M28 56h24" fill="none"/></g></g></symbol>
@@ -228,7 +309,17 @@
 <symbol id="egg" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 40 40)"><path d="M8 37Q8 23 23 23 32 2 50 14 75 12 68 37 82 62 53 65 37 78 22 62 0 61 8 37Z" fill="#fffdf8"/><circle cx="40" cy="39" r="16" fill="#ffdc53"/><path d="M33 35q2-5 6-5" fill="none"/></g></symbol>
 <symbol id="chicken" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(6 40 40)"><path d="M40 45 21 56q-15-4-13 8 1 7 10 4 6 13 12-5l18-11Z" fill="#fffdf8"/><path d="M27 49Q30 8 54 9q28 4 11 31T36 59Z" fill="#bc7852"/><path d="M43 28q3-7 10-7" fill="none"/></g></symbol>
 <symbol id="salad" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 40 40)"><path d="M19 48Q1 37 12 25q8-10 17 1Q22 3 44 12q13 4 8 19 14-21 20-2l-8 16Z" fill="#77dba4"/><circle cx="46" cy="36" r="11" fill="#ff6359"/><path d="M20 32l11 11M41 21l2 7" fill="none"/><path d="M6 42h68Q65 67 49 67H31Q12 65 6 42Z" fill="#82c7ff"/><path d="M11 52h58" fill="none"/></g></symbol>
-<symbol id="noodle" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(9 40 40)"><ellipse cx="40" cy="50" rx="34" ry="20" fill="#fffdf8"/><ellipse cx="40" cy="48" rx="26" ry="13" fill="#ffdc53"/><path d="M21 51q8-20 15 1t9-1 16-2M29 44V16m8 26V15m8 29V15M18 11h39m-39 7h39" fill="none"/><circle cx="55" cy="43" r="7" fill="#ff6359"/></g></symbol>
+<symbol id="noodle" viewBox="0 0 80 80" fill="none" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="40" cy="56" rx="34" ry="16" fill="#82c7ff"/>
+<ellipse cx="40" cy="53" rx="34" ry="14" fill="#fffdf8"/>
+<path d="M13 54Q13 45 22 43 22 32 34 34 45 24 55 38 66 39 67 53Q49 69 13 54Z" fill="#ffdc53"/>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M22 55Q25 45 38 50T58 52M32 59Q37 54 47 58M17 46Q22 43 26 45M51 40q9-2 12 7"/>
+<path d="M24 39Q27 30 36 34 46 27 52 36 61 38 55 46L47 42 39 46 32 41 27 43Z" fill="#ff6359"/>
+<path d="M36 17 68 6Q75 6 73 13L38 23Z" fill="#bdc9e6"/>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M11 18 26 14M12 24 27 20M14 30 28 26"/>
+<path d="M19 18Q19 14 23 14L34 11Q41 10 42 23V39Q39 44 36 40V26L26 30Q21 31 19 18Z" fill="#ffdc53"/>
+<path fill="none" stroke="#201d26" stroke-width="2.6" d="M26 15 29 28M32 13l4 13"/>
+</symbol>
 <symbol id="pancake" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-9 40 40)"><ellipse cx="40" cy="53" rx="31" ry="13" fill="#ffab39"/><ellipse cx="40" cy="42" rx="31" ry="13" fill="#ffab39"/><ellipse cx="40" cy="31" rx="31" ry="13" fill="#ffab39"/><path d="M22 27q15-18 37 0l-6 5v13q-4 10-9 0V34Z" fill="#bc7852"/><path d="M26 18 42 11 55 20 40 26Z" fill="#ffdc53"/></g></symbol>
 <symbol id="steak" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(4 40 40)"><path d="M8 45Q8 16 46 13 73 14 72 44T45 62Q34 52 23 61 8 70 8 45Z" fill="#ff6359"/><circle cx="54" cy="36" r="10" fill="#fff1cc"/><path d="M21 44l14-17M30 47l10-12" fill="none"/></g></symbol>
 <symbol id="cupcake" viewBox="0 0 80 80" fill="white" stroke="#201d26" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-7 40 40)"><path d="M16 44Q4 32 25 27 23 14 39 15q16 0 15 12 22 4 10 17Z" fill="#ff88ae"/><path d="M14 41h52l-7 26H21Z" fill="#b396ff"/><path d="M29 47l3 14m8-14v14m11-14-3 14" fill="none"/><circle cx="40" cy="15" r="8" fill="#ff6359"/></g></symbol>
