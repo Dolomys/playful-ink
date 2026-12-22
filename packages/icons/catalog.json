@@ -688,5 +688,992 @@
     "name": "Étincelles",
     "group": "Humeurs",
     "keywords": "éclat brille lumière succès fête"
+  },
+  {
+    "id": "surf",
+    "name": "Surf",
+    "group": "Mer",
+    "keywords": "surfboard planche surfer surfe surfing glisse ride session longboard",
+    "since": "1.1.0"
+  },
+  {
+    "id": "wave",
+    "name": "Vague",
+    "group": "Mer",
+    "keywords": "swell marée rouleau océan tsunami eau plage surf",
+    "since": "1.1.0"
+  },
+  {
+    "id": "snorkel",
+    "name": "Plongée",
+    "group": "Mer",
+    "keywords": "masque tuba snorkel snorkeling apnée sous marin",
+    "since": "1.1.0"
+  },
+  {
+    "id": "float",
+    "name": "Bouée",
+    "group": "Mer",
+    "keywords": "gonflable piscine sauvetage secours swim",
+    "since": "1.1.0"
+  },
+  {
+    "id": "shell",
+    "name": "Coquillage",
+    "group": "Mer",
+    "keywords": "coquille coquillages saint jacques sable souvenir",
+    "since": "1.1.0"
+  },
+  {
+    "id": "anchor",
+    "name": "Ancre",
+    "group": "Mer",
+    "keywords": "port bateau marine mouillage",
+    "since": "1.1.0"
+  },
+  {
+    "id": "lighthouse",
+    "name": "Phare",
+    "group": "Mer",
+    "keywords": "côte bretagne bord mer port lumière",
+    "since": "1.1.0"
+  },
+  {
+    "id": "fins",
+    "name": "Palmes",
+    "group": "Mer",
+    "keywords": "plonge nage piscine plongée natation",
+    "since": "1.1.0"
+  },
+  {
+    "id": "kayak",
+    "name": "Kayak",
+    "group": "Mer",
+    "keywords": "canoë rame rivière lac pagaie canoé",
+    "since": "1.1.0"
+  },
+  {
+    "id": "sunscreen",
+    "name": "Crème solaire",
+    "group": "Mer",
+    "keywords": "bronzage soleil coups protection indice plage",
+    "since": "1.1.0"
+  },
+  {
+    "id": "beachball",
+    "name": "Ballon de plage",
+    "group": "Mer",
+    "keywords": "volley mer piscine vacances",
+    "since": "1.1.0"
+  },
+  {
+    "id": "starfish",
+    "name": "Étoile de mer",
+    "group": "Mer",
+    "keywords": "marée sable plage océan",
+    "since": "1.1.0"
+  },
+  {
+    "id": "compass",
+    "name": "Boussole",
+    "group": "Aventure",
+    "keywords": "nord sud direction perdu orientation randonnée",
+    "since": "1.1.0"
+  },
+  {
+    "id": "backpack",
+    "name": "Sac à dos",
+    "group": "Aventure",
+    "keywords": "rando randonnée sac cartable trek sacoche",
+    "since": "1.1.0"
+  },
+  {
+    "id": "campfire",
+    "name": "Feu de camp",
+    "group": "Aventure",
+    "keywords": "bivouac camping bois braise guimauve",
+    "since": "1.1.0"
+  },
+  {
+    "id": "boots",
+    "name": "Chaussure de rando",
+    "group": "Aventure",
+    "keywords": "marche trek hike randonnée chaussure botte sentier",
+    "since": "1.1.0"
+  },
+  {
+    "id": "binoculars",
+    "name": "Jumelles",
+    "group": "Aventure",
+    "keywords": "observation safari oiseaux voir explorer",
+    "since": "1.1.0"
+  },
+  {
+    "id": "flashlight",
+    "name": "Lampe torche",
+    "group": "Aventure",
+    "keywords": "nuit camping éclairage lumière",
+    "since": "1.1.0"
+  },
+  {
+    "id": "ski",
+    "name": "Ski",
+    "group": "Aventure",
+    "keywords": "neige ski alpin piste station hiver poudreuse",
+    "since": "1.1.0"
+  },
+  {
+    "id": "snowboard",
+    "name": "Snowboard",
+    "group": "Aventure",
+    "keywords": "snow neige montagne rider glisse",
+    "since": "1.1.0"
+  },
+  {
+    "id": "parachute",
+    "name": "Parachute",
+    "group": "Aventure",
+    "keywords": "chute libre parapente saut ciel",
+    "since": "1.1.0"
+  },
+  {
+    "id": "climb",
+    "name": "Escalade",
+    "group": "Aventure",
+    "keywords": "mousqueton grimpe falaise bloc",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cabin",
+    "name": "Chalet",
+    "group": "Aventure",
+    "keywords": "cabane refuge montagne forêt bois location",
+    "since": "1.1.0"
+  },
+  {
+    "id": "hammock",
+    "name": "Hamac",
+    "group": "Aventure",
+    "keywords": "sieste repos détente vacances chill",
+    "since": "1.1.0"
+  },
+  {
+    "id": "boxing",
+    "name": "Boxe",
+    "group": "Sport",
+    "keywords": "gant combat punch ring entraînement",
+    "since": "1.1.0"
+  },
+  {
+    "id": "pingpong",
+    "name": "Ping-pong",
+    "group": "Sport",
+    "keywords": "tennis table raquette tournoi",
+    "since": "1.1.0"
+  },
+  {
+    "id": "badminton",
+    "name": "Badminton",
+    "group": "Sport",
+    "keywords": "volant sport raquettes",
+    "since": "1.1.0"
+  },
+  {
+    "id": "roller",
+    "name": "Roller",
+    "group": "Sport",
+    "keywords": "patins roulettes glisse ride",
+    "since": "1.1.0"
+  },
+  {
+    "id": "rugby",
+    "name": "Rugby",
+    "group": "Sport",
+    "keywords": "oval ballon match essai football américain",
+    "since": "1.1.0"
+  },
+  {
+    "id": "golf",
+    "name": "Golf",
+    "group": "Sport",
+    "keywords": "parcours green club trou",
+    "since": "1.1.0"
+  },
+  {
+    "id": "bowling",
+    "name": "Bowling",
+    "group": "Sport",
+    "keywords": "strike quille piste boule",
+    "since": "1.1.0"
+  },
+  {
+    "id": "billiard",
+    "name": "Billard",
+    "group": "Sport",
+    "keywords": "boule huit pool bar",
+    "since": "1.1.0"
+  },
+  {
+    "id": "darts",
+    "name": "Fléchette",
+    "group": "Sport",
+    "keywords": "cible précision bar lancer",
+    "since": "1.1.0"
+  },
+  {
+    "id": "yoga",
+    "name": "Yoga",
+    "group": "Sport",
+    "keywords": "méditation zen lotus souplesse",
+    "since": "1.1.0"
+  },
+  {
+    "id": "fishing",
+    "name": "Pêche à la ligne",
+    "group": "Sport",
+    "keywords": "poisson canne hameçon rivière lac",
+    "since": "1.1.0"
+  },
+  {
+    "id": "archery",
+    "name": "Tir à l’arc",
+    "group": "Sport",
+    "keywords": "arc archer flèche cible",
+    "since": "1.1.0"
+  },
+  {
+    "id": "scooter",
+    "name": "Scooter",
+    "group": "Transport",
+    "keywords": "vespa mobylette deux roues",
+    "since": "1.1.0"
+  },
+  {
+    "id": "motorcycle",
+    "name": "Moto",
+    "group": "Transport",
+    "keywords": "motard moto balade moteur circuit",
+    "since": "1.1.0"
+  },
+  {
+    "id": "bus",
+    "name": "Bus",
+    "group": "Transport",
+    "keywords": "autocar navette autobus car trajet",
+    "since": "1.1.0"
+  },
+  {
+    "id": "taxi",
+    "name": "Taxi",
+    "group": "Transport",
+    "keywords": "chauffeur vtc uber course voiture",
+    "since": "1.1.0"
+  },
+  {
+    "id": "tram",
+    "name": "Tramway",
+    "group": "Transport",
+    "keywords": "tram rails transport ville",
+    "since": "1.1.0"
+  },
+  {
+    "id": "heli",
+    "name": "Hélicoptère",
+    "group": "Transport",
+    "keywords": "hélico vol secours pilote",
+    "since": "1.1.0"
+  },
+  {
+    "id": "airballoon",
+    "name": "Montgolfière",
+    "group": "Transport",
+    "keywords": "ballon voyage ciel baptême",
+    "since": "1.1.0"
+  },
+  {
+    "id": "ferry",
+    "name": "Ferry",
+    "group": "Transport",
+    "keywords": "paquebot croisière bateau traversée",
+    "since": "1.1.0"
+  },
+  {
+    "id": "camper",
+    "name": "Camping-car",
+    "group": "Transport",
+    "keywords": "caravane van aménagé roadtrip vacances",
+    "since": "1.1.0"
+  },
+  {
+    "id": "kick",
+    "name": "Trottinette",
+    "group": "Transport",
+    "keywords": "électrique trott ride mobilité",
+    "since": "1.1.0"
+  },
+  {
+    "id": "fuel",
+    "name": "Essence",
+    "group": "Transport",
+    "keywords": "plein panne carburant station pompe",
+    "since": "1.1.0"
+  },
+  {
+    "id": "traffic",
+    "name": "Feu rouge",
+    "group": "Transport",
+    "keywords": "bouchon embouteillage circulation permis",
+    "since": "1.1.0"
+  },
+  {
+    "id": "taco",
+    "name": "Taco",
+    "group": "À table",
+    "keywords": "tacos mexicain repas épices",
+    "since": "1.1.0"
+  },
+  {
+    "id": "hotdog",
+    "name": "Hot-dog",
+    "group": "À table",
+    "keywords": "saucisse moutarde snack sandwich",
+    "since": "1.1.0"
+  },
+  {
+    "id": "donut",
+    "name": "Donut",
+    "group": "À table",
+    "keywords": "beignet dessert sucre",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cookie",
+    "name": "Cookie",
+    "group": "À table",
+    "keywords": "biscuit chocolat goûter",
+    "since": "1.1.0"
+  },
+  {
+    "id": "bread",
+    "name": "Baguette",
+    "group": "À table",
+    "keywords": "pain boulangerie paris tartine",
+    "since": "1.1.0"
+  },
+  {
+    "id": "egg",
+    "name": "Œuf au plat",
+    "group": "À table",
+    "keywords": "oeuf brunch petit déjeuner",
+    "since": "1.1.0"
+  },
+  {
+    "id": "chicken",
+    "name": "Poulet",
+    "group": "À table",
+    "keywords": "pilon viande barbecue poulet rôti",
+    "since": "1.1.0"
+  },
+  {
+    "id": "salad",
+    "name": "Salade",
+    "group": "À table",
+    "keywords": "légumes végétarien healthy bol",
+    "since": "1.1.0"
+  },
+  {
+    "id": "noodle",
+    "name": "Spaghettis",
+    "group": "À table",
+    "keywords": "italie pâtes carbonara spaghetti pasta",
+    "since": "1.1.0"
+  },
+  {
+    "id": "pancake",
+    "name": "Pancakes",
+    "group": "À table",
+    "keywords": "crêpes brunch sirop petit déjeuner",
+    "since": "1.1.0"
+  },
+  {
+    "id": "steak",
+    "name": "Steak",
+    "group": "À table",
+    "keywords": "boeuf viande grill entrecôte",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cupcake",
+    "name": "Cupcake",
+    "group": "À table",
+    "keywords": "muffin gâteau sucré pâtisserie",
+    "since": "1.1.0"
+  },
+  {
+    "id": "apple",
+    "name": "Pomme",
+    "group": "Marché",
+    "keywords": "apple fruit compote",
+    "since": "1.1.0"
+  },
+  {
+    "id": "banana",
+    "name": "Banane",
+    "group": "Marché",
+    "keywords": "banana fruit singe",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cherry",
+    "name": "Cerises",
+    "group": "Marché",
+    "keywords": "cerise cherry fruit",
+    "since": "1.1.0"
+  },
+  {
+    "id": "melon",
+    "name": "Pastèque",
+    "group": "Marché",
+    "keywords": "melon fruit eau été",
+    "since": "1.1.0"
+  },
+  {
+    "id": "grape",
+    "name": "Raisin",
+    "group": "Marché",
+    "keywords": "fruit vigne vendanges vin",
+    "since": "1.1.0"
+  },
+  {
+    "id": "peach",
+    "name": "Pêche",
+    "group": "Marché",
+    "keywords": "fruit abricot peach",
+    "since": "1.1.0"
+  },
+  {
+    "id": "pineapple",
+    "name": "Ananas",
+    "group": "Marché",
+    "keywords": "fruit tropical hawai",
+    "since": "1.1.0"
+  },
+  {
+    "id": "berry",
+    "name": "Fraise",
+    "group": "Marché",
+    "keywords": "fruit fraise strawberry",
+    "since": "1.1.0"
+  },
+  {
+    "id": "avocado",
+    "name": "Avocat",
+    "group": "Marché",
+    "keywords": "guacamole toast avocat fruit",
+    "since": "1.1.0"
+  },
+  {
+    "id": "carrot",
+    "name": "Carotte",
+    "group": "Marché",
+    "keywords": "légume lapin potager",
+    "since": "1.1.0"
+  },
+  {
+    "id": "chilli",
+    "name": "Piment",
+    "group": "Marché",
+    "keywords": "chili épice piquant mexique",
+    "since": "1.1.0"
+  },
+  {
+    "id": "lemon",
+    "name": "Citron",
+    "group": "Marché",
+    "keywords": "limonade agrumes jaune",
+    "since": "1.1.0"
+  },
+  {
+    "id": "panda",
+    "name": "Panda",
+    "group": "Animaux",
+    "keywords": "chine bambou",
+    "since": "1.1.0"
+  },
+  {
+    "id": "fox",
+    "name": "Renard",
+    "group": "Animaux",
+    "keywords": "forêt renarde rusé",
+    "since": "1.1.0"
+  },
+  {
+    "id": "pig",
+    "name": "Cochon",
+    "group": "Animaux",
+    "keywords": "ferme porc tirelire",
+    "since": "1.1.0"
+  },
+  {
+    "id": "penguin",
+    "name": "Pingouin",
+    "group": "Animaux",
+    "keywords": "manchot banquise",
+    "since": "1.1.0"
+  },
+  {
+    "id": "turtle",
+    "name": "Tortue",
+    "group": "Animaux",
+    "keywords": "turtle lente mer reptile",
+    "since": "1.1.0"
+  },
+  {
+    "id": "octopus",
+    "name": "Poulpe",
+    "group": "Animaux",
+    "keywords": "pieuvre tentacules mer",
+    "since": "1.1.0"
+  },
+  {
+    "id": "snail",
+    "name": "Escargot",
+    "group": "Animaux",
+    "keywords": "lent pluie coquille bourgogne",
+    "since": "1.1.0"
+  },
+  {
+    "id": "ladybug",
+    "name": "Coccinelle",
+    "group": "Animaux",
+    "keywords": "insecte chance jardin",
+    "since": "1.1.0"
+  },
+  {
+    "id": "owl",
+    "name": "Hibou",
+    "group": "Animaux",
+    "keywords": "chouette nuit oiseau",
+    "since": "1.1.0"
+  },
+  {
+    "id": "lion",
+    "name": "Lion",
+    "group": "Animaux",
+    "keywords": "jungle roi safari",
+    "since": "1.1.0"
+  },
+  {
+    "id": "monkey",
+    "name": "Singe",
+    "group": "Animaux",
+    "keywords": "banane jungle grimace",
+    "since": "1.1.0"
+  },
+  {
+    "id": "elephant",
+    "name": "Éléphant",
+    "group": "Animaux",
+    "keywords": "safari trompe éléphant",
+    "since": "1.1.0"
+  },
+  {
+    "id": "palette",
+    "name": "Palette",
+    "group": "Création",
+    "keywords": "peinture dessin art peintre couleurs",
+    "since": "1.1.0"
+  },
+  {
+    "id": "brush",
+    "name": "Pinceau",
+    "group": "Création",
+    "keywords": "peinture aquarelle loisirs peintre",
+    "since": "1.1.0"
+  },
+  {
+    "id": "piano",
+    "name": "Piano",
+    "group": "Création",
+    "keywords": "clavier musique pianiste concert",
+    "since": "1.1.0"
+  },
+  {
+    "id": "drum",
+    "name": "Tambour",
+    "group": "Création",
+    "keywords": "batterie percussion concert bruit",
+    "since": "1.1.0"
+  },
+  {
+    "id": "trumpet",
+    "name": "Trompette",
+    "group": "Création",
+    "keywords": "jazz fanfare cuivre concert",
+    "since": "1.1.0"
+  },
+  {
+    "id": "vinyl",
+    "name": "Vinyle",
+    "group": "Création",
+    "keywords": "disque platine album dj musique",
+    "since": "1.1.0"
+  },
+  {
+    "id": "film",
+    "name": "Clap",
+    "group": "Création",
+    "keywords": "cinéma tournage film vidéo réalisation",
+    "since": "1.1.0"
+  },
+  {
+    "id": "photo",
+    "name": "Photo",
+    "group": "Création",
+    "keywords": "instantané polaroid souvenir image",
+    "since": "1.1.0"
+  },
+  {
+    "id": "thread",
+    "name": "Fil",
+    "group": "Création",
+    "keywords": "couture broderie bobine textile",
+    "since": "1.1.0"
+  },
+  {
+    "id": "yarn",
+    "name": "Pelote",
+    "group": "Création",
+    "keywords": "laine tricot crochet",
+    "since": "1.1.0"
+  },
+  {
+    "id": "quill",
+    "name": "Plume",
+    "group": "Création",
+    "keywords": "écrire écriture auteur poésie encre",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cube",
+    "name": "Cube",
+    "group": "Création",
+    "keywords": "3d géométrie volume design",
+    "since": "1.1.0"
+  },
+  {
+    "id": "robot",
+    "name": "Robot",
+    "group": "Tech",
+    "keywords": "ia ai agent bot intelligence artificielle",
+    "since": "1.1.0"
+  },
+  {
+    "id": "mouse",
+    "name": "Souris",
+    "group": "Tech",
+    "keywords": "ordinateur pc gamer bureau clic",
+    "since": "1.1.0"
+  },
+  {
+    "id": "keyboard",
+    "name": "Clavier",
+    "group": "Tech",
+    "keywords": "ordinateur touches dev coder écrire",
+    "since": "1.1.0"
+  },
+  {
+    "id": "battery",
+    "name": "Batterie",
+    "group": "Tech",
+    "keywords": "panne autonomie vide énergie charge",
+    "since": "1.1.0"
+  },
+  {
+    "id": "wifi",
+    "name": "Wi-Fi",
+    "group": "Tech",
+    "keywords": "wifi internet réseau déconnexion connexion",
+    "since": "1.1.0"
+  },
+  {
+    "id": "console",
+    "name": "Console",
+    "group": "Tech",
+    "keywords": "switch jeu vidéo gaming portable",
+    "since": "1.1.0"
+  },
+  {
+    "id": "floppy",
+    "name": "Disquette",
+    "group": "Tech",
+    "keywords": "sauvegarder enregistrer disque rétro",
+    "since": "1.1.0"
+  },
+  {
+    "id": "chip",
+    "name": "Puce",
+    "group": "Tech",
+    "keywords": "processeur cpu informatique électronique",
+    "since": "1.1.0"
+  },
+  {
+    "id": "bug",
+    "name": "Bug",
+    "group": "Tech",
+    "keywords": "incident code développeur erreur panne",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cursor",
+    "name": "Curseur",
+    "group": "Tech",
+    "keywords": "clic souris sélection pointeur",
+    "since": "1.1.0"
+  },
+  {
+    "id": "vr",
+    "name": "Casque VR",
+    "group": "Tech",
+    "keywords": "virtuel réalité casque jeux simulation",
+    "since": "1.1.0"
+  },
+  {
+    "id": "satellite",
+    "name": "Satellite",
+    "group": "Tech",
+    "keywords": "orbite espace signal gps",
+    "since": "1.1.0"
+  },
+  {
+    "id": "sofa",
+    "name": "Canapé",
+    "group": "Quotidien",
+    "keywords": "salon sieste canapé série télé",
+    "since": "1.1.0"
+  },
+  {
+    "id": "bath",
+    "name": "Baignoire",
+    "group": "Quotidien",
+    "keywords": "bain mousse détente douche",
+    "since": "1.1.0"
+  },
+  {
+    "id": "tooth",
+    "name": "Dent",
+    "group": "Quotidien",
+    "keywords": "dentiste sourire dents carie",
+    "since": "1.1.0"
+  },
+  {
+    "id": "soap",
+    "name": "Savon",
+    "group": "Quotidien",
+    "keywords": "hygiène lessive bain bulles",
+    "since": "1.1.0"
+  },
+  {
+    "id": "washer",
+    "name": "Machine à laver",
+    "group": "Quotidien",
+    "keywords": "lessive linge maison laverie",
+    "since": "1.1.0"
+  },
+  {
+    "id": "lamp",
+    "name": "Lampe",
+    "group": "Quotidien",
+    "keywords": "bureau chevet lumière maison",
+    "since": "1.1.0"
+  },
+  {
+    "id": "plant",
+    "name": "Plante",
+    "group": "Quotidien",
+    "keywords": "jardin plante verte arrosage fleur",
+    "since": "1.1.0"
+  },
+  {
+    "id": "broom",
+    "name": "Balai",
+    "group": "Quotidien",
+    "keywords": "ménage sorcière nettoyer aspirateur",
+    "since": "1.1.0"
+  },
+  {
+    "id": "box",
+    "name": "Carton",
+    "group": "Quotidien",
+    "keywords": "colis livraison déménagement paquet commande",
+    "since": "1.1.0"
+  },
+  {
+    "id": "tools",
+    "name": "Marteau",
+    "group": "Quotidien",
+    "keywords": "travaux bricolage réparation construction",
+    "since": "1.1.0"
+  },
+  {
+    "id": "scales",
+    "name": "Balance",
+    "group": "Quotidien",
+    "keywords": "poids régime peser santé",
+    "since": "1.1.0"
+  },
+  {
+    "id": "paper",
+    "name": "Papier toilette",
+    "group": "Quotidien",
+    "keywords": "wc toilettes rouleau urgence",
+    "since": "1.1.0"
+  },
+  {
+    "id": "snow",
+    "name": "Flocon",
+    "group": "Nature",
+    "keywords": "hiver neige froid ski gel",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cloud",
+    "name": "Nuage",
+    "group": "Nature",
+    "keywords": "nuageux météo ciel cloud",
+    "since": "1.1.0"
+  },
+  {
+    "id": "tornado",
+    "name": "Tornade",
+    "group": "Nature",
+    "keywords": "vent tempête cyclone ouragan",
+    "since": "1.1.0"
+  },
+  {
+    "id": "sunset",
+    "name": "Coucher de soleil",
+    "group": "Nature",
+    "keywords": "sunset aube aurore soir ciel vacances",
+    "since": "1.1.0"
+  },
+  {
+    "id": "volcano",
+    "name": "Volcan",
+    "group": "Nature",
+    "keywords": "lave éruption feu île",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cactus",
+    "name": "Cactus",
+    "group": "Nature",
+    "keywords": "désert sec plante mexique",
+    "since": "1.1.0"
+  },
+  {
+    "id": "leaf",
+    "name": "Feuille",
+    "group": "Nature",
+    "keywords": "automne érable canada forêt",
+    "since": "1.1.0"
+  },
+  {
+    "id": "water",
+    "name": "Goutte",
+    "group": "Nature",
+    "keywords": "eau pluie hydratation boire",
+    "since": "1.1.0"
+  },
+  {
+    "id": "planet",
+    "name": "Planète",
+    "group": "Nature",
+    "keywords": "saturne anneaux univers espace",
+    "since": "1.1.0"
+  },
+  {
+    "id": "comet",
+    "name": "Comète",
+    "group": "Nature",
+    "keywords": "étoile filante vœu espace ciel",
+    "since": "1.1.0"
+  },
+  {
+    "id": "crystal",
+    "name": "Cristal",
+    "group": "Nature",
+    "keywords": "quartz diamant précieux pierre bijou",
+    "since": "1.1.0"
+  },
+  {
+    "id": "acorn",
+    "name": "Gland",
+    "group": "Nature",
+    "keywords": "chêne automne écureuil forêt",
+    "since": "1.1.0"
+  },
+  {
+    "id": "confetti",
+    "name": "Confettis",
+    "group": "Soirée",
+    "keywords": "anniversaire fête victoire party surprise",
+    "since": "1.1.0"
+  },
+  {
+    "id": "champagne",
+    "name": "Champagne",
+    "group": "Soirée",
+    "keywords": "mariage bouchon bulles fête prosecco",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cheers",
+    "name": "Santé",
+    "group": "Soirée",
+    "keywords": "trinquer apéro verres fête amis",
+    "since": "1.1.0"
+  },
+  {
+    "id": "partyhat",
+    "name": "Chapeau de fête",
+    "group": "Soirée",
+    "keywords": "anniversaire réveillon soirée fête",
+    "since": "1.1.0"
+  },
+  {
+    "id": "cards",
+    "name": "Cartes",
+    "group": "Soirée",
+    "keywords": "poker jeu belote casino as",
+    "since": "1.1.0"
+  },
+  {
+    "id": "speaker",
+    "name": "Enceinte",
+    "group": "Soirée",
+    "keywords": "musique son festival sono basses concert",
+    "since": "1.1.0"
+  },
+  {
+    "id": "mask",
+    "name": "Masque",
+    "group": "Soirée",
+    "keywords": "carnaval déguisement bal costume",
+    "since": "1.1.0"
+  },
+  {
+    "id": "wristband",
+    "name": "Bracelet",
+    "group": "Soirée",
+    "keywords": "festival entrée pass concert vip",
+    "since": "1.1.0"
+  },
+  {
+    "id": "surfer",
+    "name": "Surfeur",
+    "group": "Mer",
+    "keywords": "surfeuse surfing surfe rider vague océan sportif",
+    "since": "1.1.0"
   }
 ]

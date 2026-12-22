@@ -3,7 +3,7 @@
 [Galerie](https://dolomys.github.io/playful-ink/#icones) · [Fichiers individuels](svg/) · [Catalogue](catalog.json)
 
 ```sh
-npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.0.0.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.1.0.tgz
 ```
 
 En JavaScript, utilise les identifiants du catalogue pour obtenir des URL de données intégrées au module.

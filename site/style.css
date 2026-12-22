@@ -373,7 +373,8 @@ input {
     transform 0.16s,
     box-shadow 0.16s;
 }
-.panel img {
+.panel .drawing {
+  height: auto;
   width: 60%;
   filter: drop-shadow(1px 3px #211e2624);
   transition: transform 0.2s;
@@ -393,7 +394,7 @@ input {
     transform: translate(-1px, -3px);
     box-shadow: 4px 6px var(--ink);
   }
-  .tile:hover img {
+  .tile:hover :is(img, .drawing) {
     transform: rotate(-6deg) scale(1.09);
   }
   .filters button[aria-pressed="false"]:hover {

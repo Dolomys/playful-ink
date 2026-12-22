@@ -9,7 +9,7 @@ Une direction artistique inspirée des jeux de poche imprimés. Le skill guide t
 | Module | Contenu | Pour commencer |
 | --- | --- | --- |
 | [Skill](skills/playful-ink/SKILL.md) | Guide, typographies, composants CSS et interactions | [Lire le guide](skills/playful-ink/assets/GUIDE.md) |
-| [Icons](packages/icons/) | 115 dessins vectoriels, 11 familles, catalogue et symboles SVG | [Télécharger le ZIP](https://dolomys.github.io/playful-ink/icons.zip) |
+| [Icons](packages/icons/) | 256 dessins vectoriels, 18 familles, catalogue et symboles SVG | [Télécharger le ZIP](https://dolomys.github.io/playful-ink/icons.zip) |
 | [Avatars](packages/avatars/) | 23 portraits WebP de 192 × 192 px, catalogue français | [Télécharger le ZIP](https://dolomys.github.io/playful-ink/avatars.zip) |
 
 ## Le skill
@@ -28,9 +28,9 @@ La [planche interactive](skills/playful-ink/assets/index.html) s’ouvre localem
 
 ## Icônes
 
-[![Les 115 icônes illustrées](previews/icons.png)](https://dolomys.github.io/playful-ink/#icones)
+[![Les 256 icônes illustrées](previews/icons.png)](https://dolomys.github.io/playful-ink/#icones)
 
-Recherche « raclette » pour trouver le fromage ou « karaoké » pour retrouver le micro. Chaque dessin est disponible en SVG individuel. La [planche de symboles](packages/icons/ink.svg) réunit les 115 dessins dans un fichier.
+La version 1.1.0 ajoute 141 dessins. Essaie [les nouveautés](https://dolomys.github.io/playful-ink/#nouveautes) pour voir la planche de surf, le surfeur, le kayak ou les palmes. Recherche « raclette » pour trouver le fromage ou « karaoké » pour retrouver le micro. Chaque dessin est disponible en SVG individuel. La [planche de symboles](packages/icons/ink.svg) réunit les 256 dessins dans un fichier.
 
 ## Avatars
 
@@ -43,7 +43,7 @@ Les portraits sont carrés. Le composant React les affiche en cercle par défaut
 Choisis la commande du pack qui t’intéresse. Les archives npm sont hébergées sur GitHub Pages. Chaque pack expose un catalogue et des sources d’images en JavaScript, des types TypeScript et un composant React optionnel.
 
 ```sh
-npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.0.0.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.1.0.tgz
 npm install https://dolomys.github.io/playful-ink/playful-ink-avatars-1.0.0.tgz
 ```
 

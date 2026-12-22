@@ -16,13 +16,31 @@ cpSync("skills/playful-ink/assets/fonts", join(out, "fonts"), {
   recursive: true,
 });
 writeFileSync(join(out, ".nojekyll"), "");
-const data = {};
+const data = { versions: {} };
 for (const lib of ["icons", "avatars"]) {
   const dir = resolve("packages", lib),
     icons = lib === "icons",
     ext = icons ? "svg" : "webp",
     component = icons ? "Icon" : "Avatar";
+  data.versions[lib] = json(join(dir, "package.json")).version;
   const catalog = (data[lib] = json(join(dir, "catalog.json")));
+  if (icons) {
+    const symbols = catalog.map(({ id }) => {
+      const svg = readFileSync(join(dir, ext, id + ".svg"), "utf8").trim();
+      return svg
+        .replace(
+          '<svg xmlns="http://www.w3.org/2000/svg"',
+          '<symbol id="' + id + '"',
+        )
+        .replace("</svg>", "</symbol>");
+    });
+    const sprite =
+      '<svg xmlns="http://www.w3.org/2000/svg">' +
+      symbols.join("\n") +
+      "</svg>";
+    writeFileSync(join(dir, "ink.svg"), sprite);
+    writeFileSync(join(out, "ink.svg"), sprite);
+  }
   const assets = {};
   for (const { id } of catalog) {
     const file = join(dir, ext, id + "." + ext);
@@ -47,7 +65,7 @@ for (const lib of ["icons", "avatars"]) {
       Object.keys(assets)
         .map((id) => JSON.stringify(id))
         .join(" | ") +
-      ";\nexport declare const sources: Record<Id,string>;\nexport declare const catalog: {id:Id;name:string;group:string;keywords:string}[];",
+      ";\nexport declare const sources: Record<Id,string>;\nexport declare const catalog: {id:Id;name:string;group:string;keywords:string;since?:string}[];",
   );
   save(
     "react.js",

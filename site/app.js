@@ -23,6 +23,29 @@ const normalize = (s) =>
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "");
 let lib, ext, group, all, component;
+const latest = "Nouveautés";
+const isNew = (item) => item.since === data.versions.icons;
+const icons = [
+  ...data.icons.filter(isNew),
+  ...data.icons.filter((i) => !isNew(i)),
+];
+const featured = [
+  "surf",
+  "surfer",
+  "wave",
+  "snorkel",
+  "kayak",
+  "ski",
+  "backpack",
+  "campfire",
+];
+const rank = (item) => {
+  const i = featured.indexOf(item.id);
+  return i < 0 ? featured.length : i;
+};
+icons.sort((a, b) => rank(a) - rank(b));
+data.icons = icons;
+
 function select(type) {
   lib = type;
   const svg = lib === "icons";
@@ -35,11 +58,22 @@ function select(type) {
     .querySelectorAll("[data-tab]")
     .forEach((b) => b.setAttribute("aria-pressed", b.dataset.tab === type));
   $(".filters").replaceChildren(
-    ...[all, ...new Set(data[lib].map((i) => i.group))].map((name) => {
+    ...[
+      all,
+      ...(svg ? [latest] : []),
+      ...new Set(data[lib].map((i) => i.group)),
+    ].map((name) => {
       const button = document.createElement("button");
       button.textContent = name;
       button.onclick = () => {
         group = name;
+        if (svg)
+          history.replaceState(
+            null,
+            "",
+            name === latest ? "#nouveautes" : "#icones",
+          );
+
         render();
       };
       return button;
@@ -49,7 +83,11 @@ function select(type) {
   render();
 }
 function panel(item) {
-  return `<span class="panel" style="--color:${colors[data[lib].indexOf(item) % colors.length]}"><img src="${ext}/${item.id}.${ext}" alt=""></span>`;
+  const image =
+    ext === "svg"
+      ? `<svg class="drawing" viewBox="0 0 80 80" aria-hidden="true"><use href="ink.svg#${item.id}"/></svg>`
+      : `<img src="webp/${item.id}.webp" alt="">`;
+  return `<span class="panel" style="--color:${colors[data[lib].indexOf(item) % colors.length]}">${image}</span>`;
 }
 function render() {
   document
@@ -60,7 +98,7 @@ function render() {
     .map((t) => (t.length > 3 ? t.replace(/s$/, "") : t));
   const items = data[lib].filter(
     (i) =>
-      (group === all || i.group === group) &&
+      (group === all || i.group === group || (group === latest && isNew(i))) &&
       terms.every((t) => normalize(Object.values(i).join(" ")).includes(t)),
   );
   grid.replaceChildren(
@@ -77,9 +115,17 @@ function render() {
 input.oninput = render;
 $("#reset").onclick = () => select(lib);
 function route() {
-  if (!lib || ["#avatars", "#icones"].includes(location.hash))
+  if (!lib || ["#avatars", "#icones", "#nouveautes"].includes(location.hash))
     select(location.hash === "#avatars" ? "avatars" : "icons");
-  if (["#icones", "#avatars", "#collection"].includes(location.hash))
+  if (location.hash === "#nouveautes") {
+    group = latest;
+    render();
+  }
+  if (
+    ["#icones", "#avatars", "#collection", "#nouveautes"].includes(
+      location.hash,
+    )
+  )
     $("#collection").scrollIntoView();
 }
 window.onhashchange = route;
@@ -157,7 +203,9 @@ function install() {
   return code(
     "npm install https://dolomys.github.io/playful-ink/playful-ink-" +
       lib +
-      "-1.0.0.tgz",
+      "-" +
+      data.versions[lib] +
+      ".tgz",
     "la commande npm",
   );
 }
@@ -185,7 +233,7 @@ function detail(item) {
 }
 $("#pack").onclick = () =>
   modal(
-    ext === "svg" ? "115 icônes SVG" : "23 avatars WebP",
+    ext === "svg" ? "256 icônes SVG" : "23 avatars WebP",
     "Collection complète",
     `
  <p>${ext === "svg" ? "Chaque dessin en SVG, la planche de symboles et le catalogue des mots-clés." : "Les portraits en WebP 192 × 192 px avec leur catalogue."}</p>

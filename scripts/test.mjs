@@ -6,7 +6,7 @@ function checkText(file) {
   return readFileSync(file, "utf8");
 }
 for (const [lib, ext, count] of [
-  ["icons", "svg", 115],
+  ["icons", "svg", 256],
   ["avatars", "webp", 23],
 ]) {
   test(lib + " — fichiers, catalogue et archives", async () => {
@@ -17,7 +17,14 @@ for (const [lib, ext, count] of [
     assert.equal(new Set(catalog.map((i) => i.id)).size, count);
     const archive = execFileSync(
       "tar",
-      ["-tzf", "dist/playful-ink-" + lib + "-1.0.0.tgz"],
+      [
+        "-tzf",
+        "dist/playful-ink-" +
+          lib +
+          "-" +
+          JSON.parse(checkText("packages/" + lib + "/package.json")).version +
+          ".tgz",
+      ],
       { encoding: "utf8" },
     ).split("\n");
     const zip = execFileSync("unzip", ["-Z1", "dist/" + lib + ".zip"], {
@@ -55,4 +62,19 @@ test("Vitrine — scripts et ressources", () => {
     /(?:href|src)="(?!#|https:|\.\/)([^"]+)"/g,
   ))
     readFileSync("dist/" + file);
+});
+test("Nouveautés et anciens liens", () => {
+  const catalog = JSON.parse(checkText("packages/icons/catalog.json"));
+  assert.equal(catalog.filter((i) => i.since === "1.1.0").length, 141);
+  assert.equal(new Set(catalog.map((i) => i.group)).size, 18);
+  assert.equal(catalog.find((i) => i.id === "surf").group, "Mer");
+  assert.equal(checkText("dist/ink.svg"), checkText("packages/icons/ink.svg"));
+  const old = JSON.parse(
+    execFileSync(
+      "tar",
+      ["-xOzf", "dist/playful-ink-icons-1.0.0.tgz", "package/catalog.json"],
+      { encoding: "utf8" },
+    ),
+  );
+  assert.deepEqual(catalog.slice(0, old.length), old);
 });
