@@ -1,6 +1,6 @@
 ---
 name: playful-ink
-description: Appliquer le style Playful Ink à une interface web ou mobile. Utiliser pour les demandes de direction artistique Playful Ink, de composants sur papier crème, d’icônes illustrées, de mascottes ou d’avatars cartoon rétro 2D.
+description: Appliquer le style Playful Ink à une interface web ou mobile. Utiliser pour les demandes de direction artistique Playful Ink, de composants sur papier crème, d’icônes illustrées ou d’avatars cartoon rétro 2D.
 ---
 
 # Playful Ink
@@ -21,14 +21,12 @@ Retrouver l’allure d’un jeu de poche imprimé sur papier crème. L’interfa
 - Bricolage Grotesque 800 pour les titres compacts, DM Sans 500 pour le texte et 750 pour les actions. Sur le web, adapter [les variables et composants CSS](assets/style.css) au système existant. Copier uniquement les fichiers utiles dans le projet cible, garder les licences de [fonts](assets/fonts/) et ajuster les URL. Les fichiers fournis couvrent le latin. Sur mobile natif, traduire les valeurs dans le thème de la plateforme et employer un format de police compatible.
 - Garder les libellés courts et explicites. L’humour accompagne les encouragements. Pour les erreurs, indiquer comment reprendre. Respecter la langue du produit.
 
-## Icônes Playful Ink
+## Illustration et mouvement
 
-Consulter la [galerie hors ligne](assets/icons/index.html) ou chercher par nom et mots-clés dans le [catalogue](assets/icons/catalog.json). Pour illustrer un contenu, copier les SVG utiles depuis [svg/](assets/icons/svg/) dans le projet. Pour un sélecteur web complet, servir [ink.svg](assets/icons/ink.svg) depuis la même origine et utiliser `<svg viewBox="0 0 80 80" aria-hidden="true"><use href="/ink.svg#pizza"/></svg>` avec un libellé accessible sur le bouton. Garder les couleurs et les proportions du dessin.
+Partir du contenu du produit. Garder des silhouettes simples, des contours arrondis et des aplats mats. Employer les illustrations là où elles facilitent la compréhension. Pour les actions courantes, préférer des pictogrammes sobres avec un libellé clair.
 
-## Dessin et mouvement
+Selon la demande, proposer les [icônes SVG](https://dolomys.github.io/playful-ink/#icones) ou les [avatars WebP](https://dolomys.github.io/playful-ink/#avatars). Ces deux bibliothèques sont facultatives et indépendantes. Préserver les ressources existantes du projet et importer uniquement ce qui est utile.
 
-Pour les visuels, inspecter [la bande](assets/images/bande.webp) et [les expressions](assets/images/emotes.webp). Reprendre le cartoon rétro 2D, le trait épais, les yeux ivoire, les silhouettes rondes et les sourires asymétriques. Pour une nouvelle identité, inventer un personnage, un accessoire et un geste associés à l’usage. Bibi, la grille et la boule 7 restent spécifiques à Pifou sauf demande contraire.
-
-Appui de 160 ms, validation de 240 à 320 ms, scène plus longue pour une réussite rare. Pour une animation dessinée, consulter [les phases du saut](assets/images/jump.webp). Utiliser des poses distinctes et un point d’appui stable. Avec réduction des mouvements, présenter directement le résultat.
+Appui de 160 ms, validation de 240 à 320 ms. Faire porter le mouvement par l’objet manipulé. Avec réduction des mouvements, présenter directement le résultat.
 
 Vérifier le rendu aux tailles cibles, les libellés longs, le focus, les états sans couleur et la lisibilité des avatars à 32 px. Ne laisser aucune dépendance au chemin local du skill dans l’application livrée.

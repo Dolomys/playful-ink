@@ -1,77 +1,73 @@
-![Playful Ink — Du papier, de l’encre et un peu de malice. Bibi bondit devant la palette du kit.](previews/playful-ink.png)
+[![Playful Ink · Du papier, de l’encre et un peu de malice](previews/playful-ink.png)](https://dolomys.github.io/playful-ink/)
 
-**Playful Ink** est un skill de design pour donner à une application le charme d’un jeu de poche illustré. Il guide ton agent dans le choix des couleurs, des caractères, des illustrations et des animations, en s’adaptant aux composants de ton projet.
+# Playful Ink
 
-[Installer](#installation) · [Voir les 115 icônes](#115-icônes-svg) · [Feuilleter le guide](skills/playful-ink/assets/GUIDE.md) · [Explorer les portraits](skills/playful-ink/assets/images/bande.webp)
+Une direction artistique inspirée des jeux de poche imprimés. Le skill guide ton agent dans la conception d’une interface. Les illustrations se téléchargent ou s’installent séparément.
 
-## Installation
+**[Ouvrir la vitrine](https://dolomys.github.io/playful-ink/)** · [Explorer les icônes](https://dolomys.github.io/playful-ink/#icones) · [Choisir un avatar](https://dolomys.github.io/playful-ink/#avatars)
 
-Pour retrouver le skill dans tous tes projets, lance cette commande avec Node.js et Git installés.
+| Module | Contenu | Pour commencer |
+| --- | --- | --- |
+| [Skill](skills/playful-ink/SKILL.md) | Guide, typographies, composants CSS et interactions | [Lire le guide](skills/playful-ink/assets/GUIDE.md) |
+| [Icons](packages/icons/) | 115 dessins vectoriels, 11 familles, catalogue et symboles SVG | [Télécharger le ZIP](https://dolomys.github.io/playful-ink/icons.zip) |
+| [Avatars](packages/avatars/) | 23 portraits WebP de 192 × 192 px, catalogue français | [Télécharger le ZIP](https://dolomys.github.io/playful-ink/avatars.zip) |
+
+## Le skill
 
 ```sh
 npx skills add Dolomys/playful-ink -g
 ```
 
-Pour limiter l’installation au projet courant, retire `-g`. Pour cibler uniquement Codex, ajoute `-a codex`.
+Retire `-g` pour limiter l’installation au projet. Essaie par exemple dans Codex.
 
-### Premier essai dans Codex
+> $playful-ink Transforme l’accueil de mon carnet de voyage. Mets la prochaine étape en avant et anime un tampon de passeport à la validation. Garde ma navigation.
 
-> $playful-ink Transforme l’accueil de mon carnet de voyage. Mets la prochaine étape en avant, propose une icône pour chaque activité et anime un tampon de passeport quand je termine une étape. Garde la navigation existante.
+![Un carnet de voyage avec trois cartes illustrées et une validation menthe](previews/interface.png)
 
-Tu peux aussi cibler un seul détail.
+La [planche interactive](skills/playful-ink/assets/index.html) s’ouvre localement dans un navigateur. Les polices latines sont fournies avec leurs licences SIL Open Font License 1.1 pour [Bricolage Grotesque](skills/playful-ink/assets/fonts/bricolage-grotesque-LICENSE.txt) et [DM Sans](skills/playful-ink/assets/fonts/dm-sans-LICENSE.txt).
 
-> $playful-ink Reprends uniquement l’état vide de ma liste de recettes. Choisis une illustration dans la bibliothèque et donne envie d’ajouter le premier plat.
+## Icônes
 
-## Une interface à toucher
+[![Les 115 icônes illustrées](previews/icons.png)](https://dolomys.github.io/playful-ink/#icones)
 
-![Trois cartes illustrées sur fond pastel, un bouton violet avec ombre pleine et une carte de victoire couleur menthe.](previews/interface.png)
+Recherche « raclette » pour trouver le fromage ou « karaoké » pour retrouver le micro. Chaque dessin est disponible en SVG individuel. La [planche de symboles](packages/icons/ink.svg) réunit les 115 dessins dans un fichier.
 
-Une ombre franche indique où appuyer. Le bouton s’enfonce de deux pixels au toucher. Quand une action réussit, une coche accompagne le passage au vert menthe. Pour une grande victoire, la mascotte prend le relais.
+## Avatars
 
-| Élément | Signature |
-| --- | --- |
-| Papier et encre | Crème `#FFFAF0`, trait `#211E26` de 2 px |
-| Actions | Violet `#B19AFE`, ombre pleine de 3 px |
-| Titres et texte | Bricolage Grotesque 800 et DM Sans 500 |
-| Mouvement | Appui de 160 ms, validation de 240 à 320 ms, alternative sans mouvement |
+[![Les 23 portraits de la collection](previews/avatars.png)](https://dolomys.github.io/playful-ink/#avatars)
 
-[Variables et composants CSS](skills/playful-ink/assets/style.css) · [Palette complète et règles de composition](skills/playful-ink/assets/GUIDE.md#palette)
+Les portraits sont carrés. Le composant React les affiche en cercle par défaut. Chaque avatar a son propre [fichier WebP](packages/avatars/webp/).
 
-## 115 icônes SVG
+## Installer les collections
 
-[![Planche des 115 icônes Playful Ink sur fond pastel, de la maison aux étincelles.](previews/icons.png)](previews/icons.png)
+Choisis la commande du pack qui t’intéresse. Les archives npm sont hébergées sur GitHub Pages. Chaque pack expose un catalogue et des sources d’images en JavaScript, des types TypeScript et un composant React optionnel.
 
-Onze familles couvrent les voyages, les repas, les soirées, le travail, le sport, les animaux et les petits drames du quotidien. Le [catalogue français](skills/playful-ink/assets/icons/catalog.json) associe chaque dessin à des mots-clés. Essaie « raclette » pour trouver le fromage ou « karaoké » pour retrouver le micro.
-
-**Pour une seule icône**, copie le fichier depuis le [dossier SVG](skills/playful-ink/assets/icons/svg) dans les ressources de ton projet.
-
-```html
-<img src="/icons/pizza.svg" width="56" height="56" alt="Pizza" />
+```sh
+npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.0.0.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-avatars-1.0.0.tgz
 ```
 
-**Pour un sélecteur complet**, place [ink.svg](skills/playful-ink/assets/icons/ink.svg) à la racine publique de ton application et référence chaque dessin par son identifiant sur le même domaine.
+```jsx
+import { Icon } from "@playful-ink/icons/react"
+import { Avatar } from "@playful-ink/avatars/react"
 
-```html
-<button type="button" aria-label="Choisir le micro">
-  <svg width="48" height="48" viewBox="0 0 80 80" aria-hidden="true">
-    <use href="/ink.svg#mic"></use>
-  </svg>
-</button>
+export function Profile() {
+  return <div>
+    <Avatar name="tigre" alt="Tigre" size={64} />
+    <Icon name="camera" alt="Photo" size={32} />
+  </div>
+}
 ```
 
-## Une bande de personnages
+## Développement
 
-| 24 portraits | 16 expressions de Bibi |
-| :---: | :---: |
-| ![Les 24 avatars illustrés](skills/playful-ink/assets/images/bande.webp) | ![Bibi exprime la surprise, la joie et bien d’autres émotions](skills/playful-ink/assets/images/emotes.webp) |
+Le monorepo utilise npm workspaces. Avec Node.js 22, npm, zip, unzip, tar et Python 3, lance les commandes suivantes à la racine.
 
-Bibi est le chat de Pifou, le bingo entre amis qui a inspiré cette direction artistique. Pour créer ta propre mascotte, pars d’un geste lié à ton app. Un chef soulève une cloche, une pousse devient fleur, un explorateur déplie sa carte. La [planche du saut de Bibi](skills/playful-ink/assets/images/jump.webp) montre comment rythmer ce geste en 16 poses.
+```sh
+npm ci --ignore-scripts
+npm run build
+npm test
+npm run preview
+```
 
-## Explorer le kit hors ligne
-
-[Télécharge le dépôt en ZIP](https://github.com/Dolomys/playful-ink/archive/refs/heads/main.zip), décompresse-le puis ouvre les fichiers suivants dans ton navigateur.
-
-- **`skills/playful-ink/assets/index.html`** présente les couleurs, la typographie et le saut animé de Bibi.
-- **`skills/playful-ink/assets/icons/index.html`** permet de filtrer les dessins et de télécharger chaque SVG.
-
-Les deux pages fonctionnent hors ligne. Les polices latines sont fournies avec leurs licences SIL Open Font License 1.1 pour [Bricolage Grotesque](skills/playful-ink/assets/fonts/bricolage-grotesque-LICENSE.txt) et [DM Sans](skills/playful-ink/assets/fonts/dm-sans-LICENSE.txt).
+Ouvre [la vitrine locale](http://127.0.0.1:3241/). Le script de compilation lit les catalogues et les fichiers de chaque collection, génère les modules JavaScript et TypeScript puis assemble le site et les archives dans `dist/`. Relance la compilation après chaque modification. GitHub Actions teste et déploie la vitrine à chaque push sur `main`.

@@ -1,0 +1,58 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, readdirSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+function checkText(file) {
+  return readFileSync(file, "utf8");
+}
+for (const [lib, ext, count] of [
+  ["icons", "svg", 115],
+  ["avatars", "webp", 23],
+]) {
+  test(lib + " — fichiers, catalogue et archives", async () => {
+    const { catalog, sources } = await import(
+      "../packages/" + lib + "/index.js"
+    );
+    assert.equal(catalog.length, count);
+    assert.equal(new Set(catalog.map((i) => i.id)).size, count);
+    const archive = execFileSync(
+      "tar",
+      ["-tzf", "dist/playful-ink-" + lib + "-1.0.0.tgz"],
+      { encoding: "utf8" },
+    ).split("\n");
+    const zip = execFileSync("unzip", ["-Z1", "dist/" + lib + ".zip"], {
+      encoding: "utf8",
+    }).split("\n");
+    assert(archive.includes("package/react.js"));
+    assert(archive.includes("package/index.d.ts"));
+    for (const { id } of catalog) {
+      const path = ext + "/" + id + "." + ext;
+      assert(archive.includes("package/" + path));
+      assert(zip.includes(path));
+      assert.deepEqual(
+        Buffer.from(sources[id].split(",")[1], "base64"),
+        readFileSync("dist/" + path),
+      );
+      if (ext === "svg")
+        assert(checkText("packages/icons/ink.svg").includes('id="' + id + '"'));
+    }
+  });
+}
+test("Le skill est autonome", () => {
+  const files = readdirSync("skills/playful-ink", { recursive: true });
+  assert(!files.some((f) => /\.(webp|svg)$/.test(f)));
+  for (const file of ["SKILL.md", "assets/GUIDE.md", "assets/index.html"])
+    assert.doesNotMatch(
+      checkText("skills/playful-ink/" + file),
+      /bibi|images\/|mascotte/i,
+    );
+});
+test("Vitrine — scripts et ressources", () => {
+  execFileSync(process.execPath, ["--input-type=module", "--check"], {
+    input: checkText("dist/app.js"),
+  });
+  for (const [, file] of checkText("dist/index.html").matchAll(
+    /(?:href|src)="(?!#|https:|\.\/)([^"]+)"/g,
+  ))
+    readFileSync("dist/" + file);
+});

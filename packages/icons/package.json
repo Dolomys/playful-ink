@@ -1,0 +1,28 @@
+{
+  "name": "@playful-ink/icons",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "files": [
+    "svg",
+    "catalog.json",
+    "index.js",
+    "index.d.ts",
+    "react.js",
+    "react.d.ts",
+    "ink.svg"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./react": "./react.js",
+    "./*": "./*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

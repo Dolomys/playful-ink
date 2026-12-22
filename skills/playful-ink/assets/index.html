@@ -52,12 +52,23 @@
     section {
       padding: 30px 0 0;
     }
-    .cat {
+    .sample {
       width: 32%;
       flex: none;
+      display: grid;
+      place-items: center;
       aspect-ratio: 1;
-      background: url(images/chat.webp) center/contain no-repeat;
-      align-self: center;
+      transform: rotate(5deg);
+    }
+    .sample svg {
+      width: 88%;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .sample {
+        transition:
+          transform 0.28s,
+          background 0.28s;
+      }
     }
     .palette,
     .duo {
@@ -114,7 +125,7 @@
         grid-template-columns: 1fr 32%;
         gap: 8px;
       }
-      section div:first-child {
+      section > div:first-child {
         display: contents;
       }
       section h1 {
@@ -123,7 +134,7 @@
       section p {
         font-size: 15px;
       }
-      .cat {
+      .sample {
         width: 100%;
       }
       section button {
@@ -142,16 +153,31 @@
           Du papier, de l’encre<br />et un peu de malice.
         </h1>
         <p>
-          Des titres d’affiche, des boutons qui s’enfoncent et une bande de
-          personnages qui réagit à ce qu’on fait.
+          Un fond crème, un trait franc et des boutons qui s’enfoncent sous le
+          doigt.
         </p>
-        <button class="bingo-button" id="play">Voir le saut de Bibi</button>
+        <button class="bingo-button" id="play">Changer la couleur</button>
       </div>
-      <div
-        class="cat"
-        role="img"
-        aria-label="Bibi, chat noir au foulard magenta"
-      ></div>
+      <div class="sample bingo-card">
+        <svg
+          viewBox="0 0 100 100"
+          aria-hidden="true"
+          stroke="#211e26"
+          stroke-width="4"
+          stroke-linejoin="round"
+        >
+          <path
+            fill="#ffdf91"
+            d="M50 4 64 35 96 39 71 61 78 94 50 77 19 94 26 61 3 39 36 35Z"
+          />
+          <path
+            d="M43 47v5m14-5v5M44 59q6 8 12 0"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+        <output>Lilas</output>
+      </div>
     </section>
     <h2>Les couleurs</h2>
     <div class="palette"></div>
@@ -159,29 +185,18 @@
     <div class="duo">
       <div class="bingo-card">
         <small>Bricolage Grotesque · 800</small>
-        <p class="bingo-title">Carton plein !</p>
+        <p class="bingo-title">En route !</p>
       </div>
       <div class="bingo-card" style="--surface: var(--sky)">
         <small>DM Sans · 500 et 750</small>
-        <p>À une case du bingo ! J’y crois.</p>
-        <strong>Revoir la fête ↻</strong>
+        <p>Prochaine étape, Lisbonne.</p>
+        <strong>Revoir le trajet ↻</strong>
       </div>
     </div>
-    <h2>La bande et ses expressions</h2>
-    <div class="duo">
-      <div>
-        <h3>24 portraits</h3>
-        <img src="images/bande.webp" alt="Les vingt-quatre têtes originales" />
-        <p>Un regard, une silhouette et une humeur par personnage.</p>
-      </div>
-      <div>
-        <h3>16 réactions</h3>
-        <img src="images/emotes.webp" alt="Les expressions de Bibi" />
-      </div>
-    </div>
-    <a href="icons/index.html">115 icônes SVG</a> · <a href="GUIDE.md">Guide et prompts</a> ·
-    <a href="style.css">Variables CSS</a> ·
-    <a href="images/jump.webp">Les 16 poses de victoire</a>
+    <p>
+      <a href="GUIDE.md">Guide et prompts</a> ·
+      <a href="style.css">Variables CSS</a>
+    </p>
     <script>
       const palette = document.querySelector(".palette");
       for (const [
@@ -209,36 +224,16 @@
             "</code></div>",
         );
       }
-      const cat = document.querySelector(".cat"),
-        play = document.querySelector("#play"),
-        sheet = new Image();
-      sheet.src = "images/jump.webp";
-      let raf;
-      play.onclick = async () => {
-        await sheet.decode();
-        cancelAnimationFrame(raf);
-        cat.style.backgroundImage = "url(images/jump.webp)";
-        cat.style.backgroundSize = "400% 400%";
-        const cues = [
-          0, 160, 235, 310, 430, 490, 555, 635, 820, 910, 1010, 1150, 1420,
-          1660, 1900, 2040,
-        ];
-        const start = performance.now(),
-          reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-        function frame() {
-          const t = reduce ? 2040 : performance.now() - start;
-          const i = cues.filter((time) => time <= t).length - 1;
-          cat.style.backgroundPosition =
-            ((i % 4) * 100) / 3 + "% " + (Math.floor(i / 4) * 100) / 3 + "%";
-          cat.style.transform =
-            "translateY(" +
-            -18 *
-              Math.sin(Math.PI * Math.min(1, Math.max(0, (t - 410) / 600))) +
-            "%)";
-          if (t < 2040) raf = requestAnimationFrame(frame);
-        }
-        frame();
-        play.textContent = "Revoir le saut";
+      const card = document.querySelector(".sample");
+      const colors = [...palette.children].slice(4, 11);
+      let current = 0;
+      document.querySelector("#play").onclick = () => {
+        current = (current + 1) % colors.length;
+        card.style.background =
+          colors[current].querySelector("i").style.background;
+        card.style.transform = "rotate(" + (current % 2 ? -5 : 5) + "deg)";
+        card.querySelector("output").textContent =
+          colors[current].querySelector("b").textContent;
       };
     </script>
   </body>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Playful Ink · Skill de design, icônes et avatars</title>
+    <meta
+      name="description"
+      content="Un skill de design rétro 2D et deux collections indépendantes. Explore 115 icônes SVG et 23 avatars illustrés."
+    />
+    <link rel="icon" href="svg/spark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="preload"
+      href="fonts/bricolage-grotesque.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <svg aria-hidden="true" style="position: absolute; width: 0; height: 0">
+      <defs>
+        <symbol id="down" viewBox="0 0 24 24">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+        </symbol>
+        <symbol id="copy" viewBox="0 0 24 24">
+          <rect x="8" y="8" width="13" height="13" rx="3" />
+          <path d="M15 5V4Q15 3 13 3H5Q3 3 3 5v8q0 2 2 2" />
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path d="M5 19 19 5M6 5h13v13" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="./"><img src="mark.svg" alt="" />Playful Ink</a>
+        <div class="links">
+          <button data-skill>Le skill</button><a href="#icones">Icônes</a
+          ><a href="#avatars">Avatars</a>
+        </div>
+        <a class="github btn" href="https://github.com/Dolomys/playful-ink"
+          ><svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            style="fill: currentColor; stroke: none"
+          >
+            <path
+              d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.78-.25.78-.55v-2.14c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.25.73-1.54-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.17 1.19a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.19 3.17-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.06.79 2.14v3.16c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .7Z"
+            /></svg
+          >GitHub<svg><use href="#arrow" /></svg
+        ></a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div class="intro">
+          <h1>
+            Playful
+            <span
+              >Ink<svg viewBox="0 0 220 25" preserveAspectRatio="none">
+                <path d="M5 19Q90 -1 213 8Q147 9 77 21" /></svg
+            ></span>
+          </h1>
+          <p>
+            Un skill de design, <b>115 icônes</b> et <b>23 avatars</b> pour
+            donner du caractère à tes interfaces.
+          </p>
+          <div class="actions">
+            <button class="btn primary" data-skill>
+              <svg viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9-1h8" /></svg
+              >Installer le skill</button
+            ><a href="#collection"
+              >Explorer<svg viewBox="0 0 24 24">
+                <path d="M12 3v17m-7-7 7 7 7-7" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="poster" aria-hidden="true">
+          <div class="dots"></div>
+          <div class="sheet">
+            <img src="svg/rocket.svg" /><img src="svg/flower.svg" /><img
+              src="svg/camera.svg"
+            /><img src="svg/pizza.svg" />
+          </div>
+          <div class="photo"><img src="webp/tigre.webp" /><i></i></div>
+          <img class="spark" src="svg/spark.svg" /><img
+            class="bolt"
+            src="svg/bolt.svg"
+          />
+          <svg class="curl" viewBox="0 0 125 64">
+            <path d="M5 53C45 56 70 3 46 7S48 78 114 28M95 26l22-1-6 22" />
+          </svg>
+        </div>
+      </section>
+      <section id="collection" aria-label="Collections">
+        <div class="bar">
+          <div class="tabs">
+            <button data-tab="icons">Icônes <small>115</small></button
+            ><button data-tab="avatars">Avatars <small>23</small></button>
+          </div>
+          <div class="tools">
+            <label
+              ><svg viewBox="0 0 24 24">
+                <circle cx="10" cy="10" r="7" />
+                <path d="m16 16 5 5" /></svg
+              ><input
+                type="search"
+                aria-label="Rechercher"
+                placeholder="Rechercher…"
+            /></label>
+            <button id="pack" class="btn">
+              <svg><use href="#down" /></svg>Le pack
+            </button>
+          </div>
+        </div>
+        <div class="filters"></div>
+        <div class="grid"></div>
+        <div class="empty" hidden>
+          <img src="svg/ghost.svg" alt="" />
+          <p>Aucun résultat pour cette recherche.</p>
+          <button class="btn" id="reset">Tout afficher</button>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <strong>Playful Ink</strong><a href="#">Retour en haut ↑</a>
+    </footer>
+    <dialog aria-labelledby="heading">
+      <button class="close" aria-label="Fermer">×</button>
+      <div id="body"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "@playful-ink/avatars",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "files": [
+    "webp",
+    "catalog.json",
+    "index.js",
+    "index.d.ts",
+    "react.js",
+    "react.d.ts"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./react": "./react.js",
+    "./*": "./*"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
