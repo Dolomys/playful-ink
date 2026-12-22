@@ -43,7 +43,7 @@ The [WebP files](packages/avatars/webp/) are square. The React component display
 Choose either or both packages. GitHub Pages hosts the npm archives. Each package includes a catalog, image data URLs, TypeScript declarations and an optional React component.
 
 ```sh
-npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.2.2.tgz
+npm install https://dolomys.github.io/playful-ink/playful-ink-icons-1.2.3.tgz
 npm install https://dolomys.github.io/playful-ink/playful-ink-avatars-1.1.0.tgz
 ```
 
