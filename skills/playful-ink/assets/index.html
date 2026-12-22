@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Playful Ink · Direction artistique</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 970px;
+      margin: auto;
+      padding: 24px clamp(18px, 4vw, 48px) 60px;
+    }
+    header,
+    section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    header {
+      border-bottom: var(--line);
+      padding-bottom: 14px;
+      font-weight: 750;
+    }
+    header b,
+    h2,
+    h3 {
+      font: 800 30px/1.05 var(--display);
+      letter-spacing: -0.045em;
+    }
+    h1 {
+      margin: 0;
+    }
+    h2 {
+      border-top: var(--line);
+      padding-top: 22px;
+      margin: 36px 0 20px;
+    }
+    h3 {
+      margin: 0 0 10px;
+      font-size: 25px;
+    }
+    p {
+      margin: 10px 0 18px;
+      max-width: 54ch;
+    }
+    section {
+      padding: 30px 0 0;
+    }
+    .cat {
+      width: 32%;
+      flex: none;
+      aspect-ratio: 1;
+      background: url(images/chat.webp) center/contain no-repeat;
+      align-self: center;
+    }
+    .palette,
+    .duo {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--gap);
+    }
+    .palette div {
+      border: var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      font-size: 14px;
+    }
+    .palette b,
+    .palette code {
+      display: block;
+      padding: 0 10px;
+    }
+    .palette b {
+      margin-top: 7px;
+    }
+    .palette code {
+      padding-bottom: 8px;
+    }
+    .palette i {
+      height: 56px;
+      display: block;
+      border-bottom: var(--line);
+    }
+    .duo {
+      grid-template-columns: 1fr 1fr;
+    }
+    .duo img {
+      width: 100%;
+      display: block;
+      border-radius: 12px;
+    }
+    a {
+      color: inherit;
+    }
+    small {
+      font-size: 13px;
+      font-weight: 750;
+    }
+    @media (max-width: 620px) {
+      .palette {
+        grid-template-columns: 1fr 1fr;
+      }
+      .duo {
+        grid-template-columns: 1fr;
+      }
+      section {
+        display: grid;
+        grid-template-columns: 1fr 32%;
+        gap: 8px;
+      }
+      section div:first-child {
+        display: contents;
+      }
+      section h1 {
+        grid-column: 1/-1;
+      }
+      section p {
+        font-size: 15px;
+      }
+      .cat {
+        width: 100%;
+      }
+      section button {
+        grid-column: 1/-1;
+      }
+      header {
+        font-size: 13px;
+      }
+    }
+  </style>
+  <body class="bingo-ui">
+    <header><b>Playful Ink</b><span>Direction artistique · 01</span></header>
+    <section>
+      <div>
+        <h1 class="bingo-title">
+          Du papier, de l’encre<br />et un peu de malice.
+        </h1>
+        <p>
+          Des titres d’affiche, des boutons qui s’enfoncent et une bande de
+          personnages qui réagit à ce qu’on fait.
+        </p>
+        <button class="bingo-button" id="play">Voir le saut de Bibi</button>
+      </div>
+      <div
+        class="cat"
+        role="img"
+        aria-label="Bibi, chat noir au foulard magenta"
+      ></div>
+    </section>
+    <h2>Les couleurs</h2>
+    <div class="palette"></div>
+    <h2>La typographie</h2>
+    <div class="duo">
+      <div class="bingo-card">
+        <small>Bricolage Grotesque · 800</small>
+        <p class="bingo-title">Carton plein !</p>
+      </div>
+      <div class="bingo-card" style="--surface: var(--sky)">
+        <small>DM Sans · 500 et 750</small>
+        <p>À une case du bingo ! J’y crois.</p>
+        <strong>Revoir la fête ↻</strong>
+      </div>
+    </div>
+    <h2>La bande et ses expressions</h2>
+    <div class="duo">
+      <div>
+        <h3>24 portraits</h3>
+        <img src="images/bande.webp" alt="Les vingt-quatre têtes originales" />
+        <p>Un regard, une silhouette et une humeur par personnage.</p>
+      </div>
+      <div>
+        <h3>16 réactions</h3>
+        <img src="images/emotes.webp" alt="Les expressions de Bibi" />
+      </div>
+    </div>
+    <a href="icons/index.html">115 icônes SVG</a> · <a href="GUIDE.md">Guide et prompts</a> ·
+    <a href="style.css">Variables CSS</a> ·
+    <a href="images/jump.webp">Les 16 poses de victoire</a>
+    <script>
+      const palette = document.querySelector(".palette");
+      for (const [
+        i,
+        key,
+      ] of "paper ink action progress lilac honey sky peach lemon rose mint check"
+        .split(" ")
+        .entries()) {
+        const color = getComputedStyle(document.body)
+          .getPropertyValue("--" + key)
+          .trim()
+          .toUpperCase();
+        const name =
+          "Papier Encre Action Progression Lilas Miel Ciel Pêche Citron Rose Menthe Coche".split(
+            " ",
+          )[i];
+        palette.insertAdjacentHTML(
+          "beforeend",
+          '<div><i style="background:' +
+            color +
+            '"></i><b>' +
+            name +
+            "</b><code>" +
+            color +
+            "</code></div>",
+        );
+      }
+      const cat = document.querySelector(".cat"),
+        play = document.querySelector("#play"),
+        sheet = new Image();
+      sheet.src = "images/jump.webp";
+      let raf;
+      play.onclick = async () => {
+        await sheet.decode();
+        cancelAnimationFrame(raf);
+        cat.style.backgroundImage = "url(images/jump.webp)";
+        cat.style.backgroundSize = "400% 400%";
+        const cues = [
+          0, 160, 235, 310, 430, 490, 555, 635, 820, 910, 1010, 1150, 1420,
+          1660, 1900, 2040,
+        ];
+        const start = performance.now(),
+          reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        function frame() {
+          const t = reduce ? 2040 : performance.now() - start;
+          const i = cues.filter((time) => time <= t).length - 1;
+          cat.style.backgroundPosition =
+            ((i % 4) * 100) / 3 + "% " + (Math.floor(i / 4) * 100) / 3 + "%";
+          cat.style.transform =
+            "translateY(" +
+            -18 *
+              Math.sin(Math.PI * Math.min(1, Math.max(0, (t - 410) / 600))) +
+            "%)";
+          if (t < 2040) raf = requestAnimationFrame(frame);
+        }
+        frame();
+        play.textContent = "Revoir le saut";
+      };
+    </script>
+  </body>
+</html>
