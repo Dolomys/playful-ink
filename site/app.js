@@ -77,12 +77,17 @@ function render() {
 input.oninput = render;
 $("#reset").onclick = () => select(lib);
 function route() {
-  if (location.hash !== "#collection" && (location.hash || !lib))
+  if (!lib || ["#avatars", "#icones"].includes(location.hash))
     select(location.hash === "#avatars" ? "avatars" : "icons");
   if (["#icones", "#avatars", "#collection"].includes(location.hash))
     $("#collection").scrollIntoView();
 }
 window.onhashchange = route;
+document.querySelectorAll(".links a").forEach((link) => {
+  link.onclick = () => {
+    if (location.hash === link.hash) route();
+  };
+});
 route();
 document.querySelectorAll("[data-tab]").forEach(
   (b) =>
